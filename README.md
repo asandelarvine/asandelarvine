@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Điểm tin Trí tuệ Nhân tạo &amp; Mô hình Ngôn ngữ lớn &lpar;LLMs&rpar; tại Việt Nam &lpar;29/11/2026&rpar;](https://dev.to/vuhung16au/diem-tin-tri-tue-nhan-tao-mo-hinh-ngon-ngu-lon-llms-tai-viet-nam-29112026-3dhc)
-- [The Freelance Cash Flow Spreadsheet I Actually Use &lpar;Runway, Tax, and a 12-Month Forecast&rpar;](https://dev.to/aliamini/the-freelance-cash-flow-spreadsheet-i-actually-use-runway-tax-and-a-12-month-forecast-215m)
-- [Stop Giving AI Agents Your Admin Credentials](https://dev.to/forgeflows/stop-giving-ai-agents-your-admin-credentials-3g33)
-- [The Agent-First Web: Reimagining the Internet for an Autonomous AI Era From Human-Centric Websites to Machine-Native Digital Services](https://dev.to/mauryaarun/the-agent-first-web-reimagining-the-internet-for-an-autonomous-ai-era-from-human-centric-websites-4p6d)
+- [Datasette-Charts: SQL Aggregation as the Visualization Compiler](https://dev.to/mech_app_ai/datasette-charts-sql-aggregation-as-the-visualization-compiler-35dh)
+- [Media Worker Error Tracking: 3 Signals for Background Job Retry Capture](https://dev.to/owensullivan9135/media-worker-error-tracking-3-signals-for-background-job-retry-capture-gg4)
+- [Moving a multilingual WPML site from WordPress to Astro without losing the translated URLs](https://dev.to/lincchad/moving-a-multilingual-wpml-site-from-wordpress-to-astro-without-losing-the-translated-urls-f93)
+- [IAB RMT Explained: How Macro Labels Map to OpenRTB Video Fields](https://dev.to/aleksuix/iab-rmt-explained-how-macro-labels-map-to-openrtb-video-fields-3bh3)
 <!-- BLOG-POST-LIST:END -->
 
