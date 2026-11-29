@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Datasette-Charts: SQL Aggregation as the Visualization Compiler](https://dev.to/mech_app_ai/datasette-charts-sql-aggregation-as-the-visualization-compiler-35dh)
-- [Media Worker Error Tracking: 3 Signals for Background Job Retry Capture](https://dev.to/owensullivan9135/media-worker-error-tracking-3-signals-for-background-job-retry-capture-gg4)
-- [Moving a multilingual WPML site from WordPress to Astro without losing the translated URLs](https://dev.to/lincchad/moving-a-multilingual-wpml-site-from-wordpress-to-astro-without-losing-the-translated-urls-f93)
-- [IAB RMT Explained: How Macro Labels Map to OpenRTB Video Fields](https://dev.to/aleksuix/iab-rmt-explained-how-macro-labels-map-to-openrtb-video-fields-3bh3)
+- [I Broke My AWS CI/CD Pipeline 6 Times. One Failure Was Chrome&#39;s Fault.](https://dev.to/shadow_scribe_a39af3d80a2/i-broke-my-aws-cicd-pipeline-6-times-one-failure-was-chromes-fault-4f6k)
+- [NonoDB in practice #1: expiring invite tokens without Redis or cron](https://dev.to/gendus/nonodb-in-practice-1-expiring-invite-tokens-without-redis-or-cron-4hol)
+- [Rounds and fog: how I made Claude Code lead a brainstorm without drowning me in questions](https://dev.to/pavelvod/rounds-and-fog-how-i-made-claude-code-lead-a-brainstorm-without-drowning-me-in-questions-47hk)
+- [🚀 How to Host a Scalable Web Application on AWS?](https://dev.to/raj_goud_505780164daa76b7/how-to-host-a-scalable-web-application-on-aws-2l42)
 <!-- BLOG-POST-LIST:END -->
 
