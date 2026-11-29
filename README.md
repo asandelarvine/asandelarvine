@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [From Excel to C: How Remainder Clocks Became Prime Clock Sieve](https://dev.to/tropie71/from-excel-to-c-how-remainder-clocks-became-prime-clock-sieve-2dm8)
-- [AI video ads for online stores: build a testing pipeline, not one big ad](https://dev.to/clickpopai/ai-video-ads-for-online-stores-build-a-testing-pipeline-not-one-big-ad-37mb)
-- [I Want to Become a Google Developer Expert. Here&#39;s My Plan.](https://dev.to/gdg/i-want-to-become-a-google-developer-expert-heres-my-plan-43e4)
-- [Patching Mitel MiCollab AWV for CVE-2026-133323 after the KEV deadline](https://dev.to/ioneyrezende/patching-mitel-micollab-awv-for-cve-2026-133323-after-the-kev-deadline-2a3e)
+- [Why your Supabase query returns nothing, with no error &lpar;3 common causes&rpar;](https://dev.to/kurosworks/why-your-supabase-query-returns-nothing-with-no-error-3-common-causes-5a15)
+- [A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent](https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e)
+- [When a Scanner Finds the Zero-Day Before You Can Fix It, Block What Your Tests Never Saw](https://dev.to/vadim_albarov/when-a-scanner-finds-the-zero-day-before-you-can-fix-it-block-what-your-tests-never-saw-1h9o)
+- [Why Do Different Sources Give Me Different Bra Sizes? Build the Sizing Rules in JavaScript and Watch Them Disagree](https://dev.to/charlotte_nelson_9aadde70/why-do-different-sources-give-me-different-bra-sizes-build-the-sizing-rules-in-javascript-and-4k2a)
 <!-- BLOG-POST-LIST:END -->
 
