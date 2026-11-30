@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Why your Supabase query returns nothing, with no error &lpar;3 common causes&rpar;](https://dev.to/kurosworks/why-your-supabase-query-returns-nothing-with-no-error-3-common-causes-5a15)
-- [A Minimal WebMCP Demo in Chrome: Typed, Tested Headless, and Driven by an Agent](https://dev.to/gde/a-minimal-webmcp-demo-in-chrome-typed-tested-headless-and-driven-by-an-agent-109e)
-- [When a Scanner Finds the Zero-Day Before You Can Fix It, Block What Your Tests Never Saw](https://dev.to/vadim_albarov/when-a-scanner-finds-the-zero-day-before-you-can-fix-it-block-what-your-tests-never-saw-1h9o)
-- [Why Do Different Sources Give Me Different Bra Sizes? Build the Sizing Rules in JavaScript and Watch Them Disagree](https://dev.to/charlotte_nelson_9aadde70/why-do-different-sources-give-me-different-bra-sizes-build-the-sizing-rules-in-javascript-and-4k2a)
+- [Satya Nadella on AI Agents: What SMBs Should Build](https://dev.to/lamingsrb/satya-nadella-on-ai-agents-what-smbs-should-build-215b)
+- [OpenAI Private Intelligence: Who Can See Your AI Data?](https://dev.to/lamingsrb/openai-private-intelligence-who-can-see-your-ai-data-4483)
+- [Where the Engineering Mindset Started](https://dev.to/tameshbhave1/where-the-engineering-mindset-started-2a1d)
+- [How font identification actually works &lpar;and why two fonts look identical&rpar;](https://dev.to/bm_lm_a5b33702d6aa3271c49/how-font-identification-actually-works-and-why-two-fonts-look-identical-1bdf)
 <!-- BLOG-POST-LIST:END -->
 
