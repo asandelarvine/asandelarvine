@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Satya Nadella on AI Agents: What SMBs Should Build](https://dev.to/lamingsrb/satya-nadella-on-ai-agents-what-smbs-should-build-215b)
-- [OpenAI Private Intelligence: Who Can See Your AI Data?](https://dev.to/lamingsrb/openai-private-intelligence-who-can-see-your-ai-data-4483)
-- [Where the Engineering Mindset Started](https://dev.to/tameshbhave1/where-the-engineering-mindset-started-2a1d)
-- [How font identification actually works &lpar;and why two fonts look identical&rpar;](https://dev.to/bm_lm_a5b33702d6aa3271c49/how-font-identification-actually-works-and-why-two-fonts-look-identical-1bdf)
+- [WordPress Slow After Login: Build a Request-Level Performance Checklist](https://dev.to/jabinpou/wordpress-slow-after-login-build-a-request-level-performance-checklist-27l4)
+- [Got a messy CSV? 5 open-source tools to try locally, with the catch for each](https://dev.to/therepodudehq/got-a-messy-csv-5-open-source-tools-to-try-locally-with-the-catch-for-each-j4a)
+- [How to find every Telegram post that mentions your crypto token](https://dev.to/itsblimbo/how-to-find-every-telegram-post-that-mentions-your-crypto-token-592e)
+- [Moderating a small Arabic chat room: what actually works](https://dev.to/chat_arabic_9263d761aed4e/moderating-a-small-arabic-chat-room-what-actually-works-1o5d)
 <!-- BLOG-POST-LIST:END -->
 
