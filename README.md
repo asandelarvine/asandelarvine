@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [WordPress Slow After Login: Build a Request-Level Performance Checklist](https://dev.to/jabinpou/wordpress-slow-after-login-build-a-request-level-performance-checklist-27l4)
-- [Got a messy CSV? 5 open-source tools to try locally, with the catch for each](https://dev.to/therepodudehq/got-a-messy-csv-5-open-source-tools-to-try-locally-with-the-catch-for-each-j4a)
-- [How to find every Telegram post that mentions your crypto token](https://dev.to/itsblimbo/how-to-find-every-telegram-post-that-mentions-your-crypto-token-592e)
-- [Moderating a small Arabic chat room: what actually works](https://dev.to/chat_arabic_9263d761aed4e/moderating-a-small-arabic-chat-room-what-actually-works-1o5d)
+- [A Developer&#39;s Guide to the SAAX Protocol](https://dev.to/brudy_dev24/a-developers-guide-to-the-saax-protocol-1k0f)
+- [A JPEG can carry the right caption and the wrong one](https://dev.to/bulldo_gs/a-jpeg-can-carry-the-right-caption-and-the-wrong-one-5d5d)
+- [Why Enterprises Need Auditable AI Agent Transactions](https://dev.to/brudy_dev24/why-enterprises-need-auditable-ai-agent-transactions-2di4)
+- [SAAX, x402, AP2, and ACP: How Protocols Work Together](https://dev.to/brudy_dev24/saax-x402-ap2-and-acp-how-protocols-work-together-39p9)
 <!-- BLOG-POST-LIST:END -->
 
