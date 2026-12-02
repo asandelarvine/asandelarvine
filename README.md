@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [A Developer&#39;s Guide to the SAAX Protocol](https://dev.to/brudy_dev24/a-developers-guide-to-the-saax-protocol-1k0f)
-- [A JPEG can carry the right caption and the wrong one](https://dev.to/bulldo_gs/a-jpeg-can-carry-the-right-caption-and-the-wrong-one-5d5d)
-- [Why Enterprises Need Auditable AI Agent Transactions](https://dev.to/brudy_dev24/why-enterprises-need-auditable-ai-agent-transactions-2di4)
-- [SAAX, x402, AP2, and ACP: How Protocols Work Together](https://dev.to/brudy_dev24/saax-x402-ap2-and-acp-how-protocols-work-together-39p9)
+- [What SQLite does when two processes write at once](https://dev.to/remdore/what-sqlite-does-when-two-processes-write-at-once-59m0)
+- [Downscaling AI Images Without Mushy Text: Pillow Resampling Filters Compared](https://dev.to/m_paracha_a63465ffdebe577/downscaling-ai-images-without-mushy-text-pillow-resampling-filters-compared-5cg)
+- [Supprimer sans trace, c&#39;est perdre la preuve qu&#39;on a supprimé](https://dev.to/devdusud/supprimer-sans-trace-cest-perdre-la-preuve-quon-a-supprime-ljn)
+- [Databricks System Tables Explained: What Each One Answers](https://dev.to/nagaraju_bondala/databricks-system-tables-explained-what-each-one-answers-2c0e)
 <!-- BLOG-POST-LIST:END -->
 
