@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [What SQLite does when two processes write at once](https://dev.to/remdore/what-sqlite-does-when-two-processes-write-at-once-59m0)
-- [Downscaling AI Images Without Mushy Text: Pillow Resampling Filters Compared](https://dev.to/m_paracha_a63465ffdebe577/downscaling-ai-images-without-mushy-text-pillow-resampling-filters-compared-5cg)
-- [Supprimer sans trace, c&#39;est perdre la preuve qu&#39;on a supprimé](https://dev.to/devdusud/supprimer-sans-trace-cest-perdre-la-preuve-quon-a-supprime-ljn)
-- [Databricks System Tables Explained: What Each One Answers](https://dev.to/nagaraju_bondala/databricks-system-tables-explained-what-each-one-answers-2c0e)
+- [How to Replay AI Agent Conversations After a Prompt Change](https://dev.to/_bd591a1907f9af94491a9/how-to-replay-ai-agent-conversations-after-a-prompt-change-2i7l)
+- [Record Model Provenance Before a Green Gate Merges](https://dev.to/codego_3211/record-model-provenance-before-a-green-gate-merges-1039)
+- [Rollback Scope: What an AI Patch Revert Won&#39;t Restore](https://dev.to/gitgo_5662/rollback-scope-what-an-ai-patch-revert-wont-restore-2484)
+- [Kafka Architecture Explained: Brokers, Partitions, KRaft](https://dev.to/algosimplified/kafka-architecture-explained-brokers-partitions-kraft-259o)
 <!-- BLOG-POST-LIST:END -->
 
