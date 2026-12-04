@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [How to Replay AI Agent Conversations After a Prompt Change](https://dev.to/_bd591a1907f9af94491a9/how-to-replay-ai-agent-conversations-after-a-prompt-change-2i7l)
-- [Record Model Provenance Before a Green Gate Merges](https://dev.to/codego_3211/record-model-provenance-before-a-green-gate-merges-1039)
-- [Rollback Scope: What an AI Patch Revert Won&#39;t Restore](https://dev.to/gitgo_5662/rollback-scope-what-an-ai-patch-revert-wont-restore-2484)
-- [Kafka Architecture Explained: Brokers, Partitions, KRaft](https://dev.to/algosimplified/kafka-architecture-explained-brokers-partitions-kraft-259o)
+- [Prompt Engineering from Scratch &lpar;Part 6&rpar;: Beyond Single Prompts - RAG, Agents, and Production AI Systems](https://dev.to/darshan_kunwar/prompt-engineering-from-scratch-part-6-beyond-single-prompts-rag-agents-and-production-ai-52ho)
+- [Your AI agent built a website. Now what?](https://dev.to/agentyak/your-ai-agent-built-a-website-now-what-cc2)
+- [399 SHIRASAGI page matches do not prove SSRF exploitation](https://dev.to/stark_zhuang_df5076f35c68/399-shirasagi-page-matches-do-not-prove-ssrf-exploitation-20bg)
+- [Extracting Predicate Devices and ISO 10993 / IEC 60601 Testing Standards From 529 Live 2026 FDA 510&lpar;k&rpar; Summary PDFs](https://dev.to/specstream/extracting-predicate-devices-and-iso-10993-iec-60601-testing-standards-from-529-live-2026-fda-13j5)
 <!-- BLOG-POST-LIST:END -->
 
