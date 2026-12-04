@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [It felt like love. It was a list.](https://dev.to/thisispage404/it-felt-like-love-it-was-a-list-pd7)
-- [A test that hangs if my layouts ever run in sequence](https://dev.to/konstantinos_blavakis_e28/a-test-that-hangs-if-my-layouts-ever-run-in-sequence-22gh)
-- [Product Catalogue Images — Bulk Progress Contracts for Replaceable Background Removal](https://dev.to/siegfriedfletcher5869/product-catalogue-images-bulk-progress-contracts-for-replaceable-background-removal-3o0e)
-- [AI Sovereignty - Open Models and Open Standards](https://dev.to/georgiakali/ai-sovereignty-open-models-and-open-standards-3nhf)
+- [Building a diff view for a Spanish rewriting editor](https://dev.to/mateov/building-a-diff-view-for-a-spanish-rewriting-editor-14a)
+- [Newsletter Domain Onboarding — Bundle DNS Setup With Mail Verification and Drift Checks](https://dev.to/finneganblake3578/newsletter-domain-onboarding-bundle-dns-setup-with-mail-verification-and-drift-checks-4n3a)
+- [Microsoft 365 had no backup. Zero bytes.](https://dev.to/alexdev13/microsoft-365-had-no-backup-zero-bytes-5ahk)
+- [Building a $0 Real-Time 3D Global Disaster Command Center with GitHub Actions, Three.js, and Native Android](https://dev.to/cryptoprince9/building-a-0-real-time-3d-global-disaster-command-center-with-github-actions-threejs-and-native-25h)
 <!-- BLOG-POST-LIST:END -->
 
