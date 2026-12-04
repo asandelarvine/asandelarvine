@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Prompt Engineering from Scratch &lpar;Part 6&rpar;: Beyond Single Prompts - RAG, Agents, and Production AI Systems](https://dev.to/darshan_kunwar/prompt-engineering-from-scratch-part-6-beyond-single-prompts-rag-agents-and-production-ai-52ho)
-- [Your AI agent built a website. Now what?](https://dev.to/agentyak/your-ai-agent-built-a-website-now-what-cc2)
-- [399 SHIRASAGI page matches do not prove SSRF exploitation](https://dev.to/stark_zhuang_df5076f35c68/399-shirasagi-page-matches-do-not-prove-ssrf-exploitation-20bg)
-- [Extracting Predicate Devices and ISO 10993 / IEC 60601 Testing Standards From 529 Live 2026 FDA 510&lpar;k&rpar; Summary PDFs](https://dev.to/specstream/extracting-predicate-devices-and-iso-10993-iec-60601-testing-standards-from-529-live-2026-fda-13j5)
+- [It felt like love. It was a list.](https://dev.to/thisispage404/it-felt-like-love-it-was-a-list-pd7)
+- [A test that hangs if my layouts ever run in sequence](https://dev.to/konstantinos_blavakis_e28/a-test-that-hangs-if-my-layouts-ever-run-in-sequence-22gh)
+- [Product Catalogue Images — Bulk Progress Contracts for Replaceable Background Removal](https://dev.to/siegfriedfletcher5869/product-catalogue-images-bulk-progress-contracts-for-replaceable-background-removal-3o0e)
+- [AI Sovereignty - Open Models and Open Standards](https://dev.to/georgiakali/ai-sovereignty-open-models-and-open-standards-3nhf)
 <!-- BLOG-POST-LIST:END -->
 
