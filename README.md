@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Strategic MVP Building for AI Founders: Build the Evidence Ladder, Not the Demo](https://dev.to/khushi_bhaumik_6b3f5307c9/strategic-mvp-building-for-ai-founders-build-the-evidence-ladder-not-the-demo-3afg)
-- [Building Better Digital Workflows for Society Management and Apartment Maintenance](https://dev.to/aptapace_innovations_a50a/building-better-digital-workflows-for-society-management-and-apartment-maintenance-5f4d)
-- [The spam I wrote about kept coming. Eleven invite codes, and the last one borrowed a familiar name.](https://dev.to/jo-do/the-spam-i-wrote-about-kept-coming-eleven-invite-codes-and-the-last-one-borrowed-a-familiar-name-242g)
-- [Several coding agents on one task: handling their approvals in a group chat &lpar;Kiteline 12-03&rpar;](https://dev.to/hon6/several-coding-agents-on-one-task-handling-their-approvals-in-a-group-chat-kiteline-12-03-429l)
+- [YouTube Transcript to Clean Text: 3 Methods Compared](https://dev.to/chenshicanshipit/youtube-transcript-to-clean-text-3-methods-compared-1g33)
+- [Raw tool-call overhead vs a zero-MCP CLI on Windows: what I measured](https://dev.to/xgbtxy/raw-tool-call-overhead-vs-a-zero-mcp-cli-on-windows-what-i-measured-3m9k)
+- [How to Make Pandoc PDFs Without LaTeX: Weavon Does It in 9 MB &lpar;No TikZ&rpar;](https://dev.to/alanwest/how-to-make-pandoc-pdfs-without-latex-weavon-does-it-in-9-mb-no-tikz-31an)
+- [Our health app listed Kenya&#39;s child helpline under the Red Cross number](https://dev.to/xander-aj3/our-health-app-listed-kenyas-child-helpline-under-the-red-cross-number-375a)
 <!-- BLOG-POST-LIST:END -->
 
