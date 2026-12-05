@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [YouTube Transcript to Clean Text: 3 Methods Compared](https://dev.to/chenshicanshipit/youtube-transcript-to-clean-text-3-methods-compared-1g33)
-- [Raw tool-call overhead vs a zero-MCP CLI on Windows: what I measured](https://dev.to/xgbtxy/raw-tool-call-overhead-vs-a-zero-mcp-cli-on-windows-what-i-measured-3m9k)
-- [How to Make Pandoc PDFs Without LaTeX: Weavon Does It in 9 MB &lpar;No TikZ&rpar;](https://dev.to/alanwest/how-to-make-pandoc-pdfs-without-latex-weavon-does-it-in-9-mb-no-tikz-31an)
-- [Our health app listed Kenya&#39;s child helpline under the Red Cross number](https://dev.to/xander-aj3/our-health-app-listed-kenyas-child-helpline-under-the-red-cross-number-375a)
+- [Stop making your agent click pixels: build the app so it can operate it](https://dev.to/emma019_kagra/stop-making-your-agent-click-pixels-build-the-app-so-it-can-operate-it-4ckp)
+- [[Boost]](https://dev.to/isaque_silvachaves/-318n)
+- [One AWS Session per Tenant: How to Isolate S3 Files by Organization or by Use](https://dev.to/isaque_silvachaves/one-aws-session-per-tenant-how-to-isolate-s3-files-by-organization-or-by-use-64h)
+- [One coding agent was too slow, so I stopped supervising it and gave it a fleet](https://dev.to/emma019_kagra/one-coding-agent-was-too-slow-so-i-stopped-supervising-it-and-gave-it-a-fleet-2c4p)
 <!-- BLOG-POST-LIST:END -->
 
