@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Building a diff view for a Spanish rewriting editor](https://dev.to/mateov/building-a-diff-view-for-a-spanish-rewriting-editor-14a)
-- [Newsletter Domain Onboarding — Bundle DNS Setup With Mail Verification and Drift Checks](https://dev.to/finneganblake3578/newsletter-domain-onboarding-bundle-dns-setup-with-mail-verification-and-drift-checks-4n3a)
-- [Microsoft 365 had no backup. Zero bytes.](https://dev.to/alexdev13/microsoft-365-had-no-backup-zero-bytes-5ahk)
-- [Building a $0 Real-Time 3D Global Disaster Command Center with GitHub Actions, Three.js, and Native Android](https://dev.to/cryptoprince9/building-a-0-real-time-3d-global-disaster-command-center-with-github-actions-threejs-and-native-25h)
+- [Strategic MVP Building for AI Founders: Build the Evidence Ladder, Not the Demo](https://dev.to/khushi_bhaumik_6b3f5307c9/strategic-mvp-building-for-ai-founders-build-the-evidence-ladder-not-the-demo-3afg)
+- [Building Better Digital Workflows for Society Management and Apartment Maintenance](https://dev.to/aptapace_innovations_a50a/building-better-digital-workflows-for-society-management-and-apartment-maintenance-5f4d)
+- [The spam I wrote about kept coming. Eleven invite codes, and the last one borrowed a familiar name.](https://dev.to/jo-do/the-spam-i-wrote-about-kept-coming-eleven-invite-codes-and-the-last-one-borrowed-a-familiar-name-242g)
+- [Several coding agents on one task: handling their approvals in a group chat &lpar;Kiteline 12-03&rpar;](https://dev.to/hon6/several-coding-agents-on-one-task-handling-their-approvals-in-a-group-chat-kiteline-12-03-429l)
 <!-- BLOG-POST-LIST:END -->
 
