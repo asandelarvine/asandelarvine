@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Understanding Voice Cloning: The Technology Behind It](https://dev.to/voice_developer/understanding-voice-cloning-the-technology-behind-it-4lp9)
-- [Recording a Google Meet call without a bot: tab audio plus mic in the browser](https://dev.to/grixhub/recording-a-google-meet-call-without-a-bot-tab-audio-plus-mic-in-the-browser-pb3)
-- [Implementing Transaction Boundaries to Prevent Data Inconsistency Caused by SQLAlchemy&#39;s Implicit Flushes](https://dev.to/toai/implementing-transaction-boundaries-to-prevent-data-inconsistency-caused-by-sqlalchemys-implicit-18hj)
-- [The inbox agent that refuses to take orders from email](https://dev.to/codepanda854/the-inbox-agent-that-refuses-to-take-orders-from-email-31im)
+- [Reading Log #13 — The models learned “plausible”. Not “present”.](https://dev.to/hr1juldey/reading-log-13-the-models-learned-plausible-not-present-504c)
+- [Adding JazzCash or Easypaisa to Your App? Check What You Are Selling First](https://dev.to/fyno_technologiessmcpri/adding-jazzcash-or-easypaisa-to-your-app-check-what-you-are-selling-first-10ce)
+- [A birthday drawing game for eight: a running order](https://dev.to/board_it_b11ff7d58bf863f8/a-birthday-drawing-game-for-eight-a-running-order-d65)
+- [What &#39;Privacy&#39; Actually Means When You Build an Offline Android App in 2026](https://dev.to/devanshu_patil/what-privacy-actually-means-when-you-build-an-offline-android-app-in-2026-12ko)
 <!-- BLOG-POST-LIST:END -->
 
