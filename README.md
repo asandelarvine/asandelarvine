@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Stop making your agent click pixels: build the app so it can operate it](https://dev.to/emma019_kagra/stop-making-your-agent-click-pixels-build-the-app-so-it-can-operate-it-4ckp)
-- [[Boost]](https://dev.to/isaque_silvachaves/-318n)
-- [One AWS Session per Tenant: How to Isolate S3 Files by Organization or by Use](https://dev.to/isaque_silvachaves/one-aws-session-per-tenant-how-to-isolate-s3-files-by-organization-or-by-use-64h)
-- [One coding agent was too slow, so I stopped supervising it and gave it a fleet](https://dev.to/emma019_kagra/one-coding-agent-was-too-slow-so-i-stopped-supervising-it-and-gave-it-a-fleet-2c4p)
+- [Understanding Voice Cloning: The Technology Behind It](https://dev.to/voice_developer/understanding-voice-cloning-the-technology-behind-it-4lp9)
+- [Recording a Google Meet call without a bot: tab audio plus mic in the browser](https://dev.to/grixhub/recording-a-google-meet-call-without-a-bot-tab-audio-plus-mic-in-the-browser-pb3)
+- [Implementing Transaction Boundaries to Prevent Data Inconsistency Caused by SQLAlchemy&#39;s Implicit Flushes](https://dev.to/toai/implementing-transaction-boundaries-to-prevent-data-inconsistency-caused-by-sqlalchemys-implicit-18hj)
+- [The inbox agent that refuses to take orders from email](https://dev.to/codepanda854/the-inbox-agent-that-refuses-to-take-orders-from-email-31im)
 <!-- BLOG-POST-LIST:END -->
 
