@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Designing Cursor Rules and a CLAUDE.md That Actually Change What the Agent Writes](https://dev.to/yunseokseo/designing-cursor-rules-and-a-claudemd-that-actually-change-what-the-agent-writes-1mpe)
-- [Percentiles: summary vs histogram](https://dev.to/adityagupta26/percentiles-summary-vs-histogram-2m6c)
-- [Pydantic&#39;s Smart Union Counts Fields to Pick a Model. One Optional Field Can Flip It](https://dev.to/gabrielanhaia/pydantics-smart-union-counts-fields-to-pick-a-model-one-optional-field-can-flip-it-3c2b)
-- [Daily and Weekly Summary Emails Managers Actually Read: What to Put In Them](https://dev.to/timodesk/daily-and-weekly-summary-emails-managers-actually-read-what-to-put-in-them-3agi)
+- [Short Pages Are Not the End: A Proposed Check for LIMIT/OFFSET Walks](https://dev.to/hackgo_6978/short-pages-are-not-the-end-a-proposed-check-for-limitoffset-walks-4n0)
+- [Why AI Agents Need More Than Just Powerful LLMs](https://dev.to/shreyasbuildsai/why-ai-agents-need-more-than-just-powerful-llms-3pg1)
+- [Building a Shizuku-Free, Zero-sshd Reverse SSH ADB Tunnel over Cloudflare Tunnel &lpar;Plus Turning a $40 5G Pocket Router into a Self-Healing Node&rpar;](https://dev.to/kamihicouki/building-a-shizuku-free-zero-sshd-reverse-ssh-adb-tunnel-over-cloudflare-tunnel-plus-turning-a-43j5)
+- [One Flag, Two Formats: A Stream Contract for Codex CLI in Team Pipelines](https://dev.to/devx_6522/one-flag-two-formats-a-stream-contract-for-codex-cli-in-team-pipelines-2o32)
 <!-- BLOG-POST-LIST:END -->
 
