@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Validating and Generating Factur-X / ZUGFeRD &lpar;EN 16931&rpar; PDF/A-3 E-Invoices 100% Client-Side in JavaScript](https://dev.to/orderdock_support_7a0c0d1/validating-and-generating-factur-x-zugferd-en-16931-pdfa-3-e-invoices-100-client-side-in-441h)
-- [I Picked Firestore for One SaaS and Supabase for the Other. I Use Neither as a BaaS.](https://dev.to/nabeelbaghoor/i-picked-firestore-for-one-saas-and-supabase-for-the-other-i-use-neither-as-a-baas-5hj1)
-- [How I Built a Browser-Based Screen Studio Alternative &lpar;Smooth Zooms &amp; 4K Export&rpar; with HTML5 Canvas and MediaRecorder](https://dev.to/orderdock_support_7a0c0d1/how-i-built-a-browser-based-screen-studio-alternative-smooth-zooms-4k-export-with-html5-canvas-1bld)
-- [Seller Notifications: Email and SMS Timeout Handling With Polling Acceptance Tests](https://dev.to/malachinilsson7591/seller-notifications-email-and-sms-timeout-handling-with-polling-acceptance-tests-58f1)
+- [Designing Cursor Rules and a CLAUDE.md That Actually Change What the Agent Writes](https://dev.to/yunseokseo/designing-cursor-rules-and-a-claudemd-that-actually-change-what-the-agent-writes-1mpe)
+- [Percentiles: summary vs histogram](https://dev.to/adityagupta26/percentiles-summary-vs-histogram-2m6c)
+- [Pydantic&#39;s Smart Union Counts Fields to Pick a Model. One Optional Field Can Flip It](https://dev.to/gabrielanhaia/pydantics-smart-union-counts-fields-to-pick-a-model-one-optional-field-can-flip-it-3c2b)
+- [Daily and Weekly Summary Emails Managers Actually Read: What to Put In Them](https://dev.to/timodesk/daily-and-weekly-summary-emails-managers-actually-read-what-to-put-in-them-3agi)
 <!-- BLOG-POST-LIST:END -->
 
