@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Short Pages Are Not the End: A Proposed Check for LIMIT/OFFSET Walks](https://dev.to/hackgo_6978/short-pages-are-not-the-end-a-proposed-check-for-limitoffset-walks-4n0)
-- [Why AI Agents Need More Than Just Powerful LLMs](https://dev.to/shreyasbuildsai/why-ai-agents-need-more-than-just-powerful-llms-3pg1)
-- [Building a Shizuku-Free, Zero-sshd Reverse SSH ADB Tunnel over Cloudflare Tunnel &lpar;Plus Turning a $40 5G Pocket Router into a Self-Healing Node&rpar;](https://dev.to/kamihicouki/building-a-shizuku-free-zero-sshd-reverse-ssh-adb-tunnel-over-cloudflare-tunnel-plus-turning-a-43j5)
-- [One Flag, Two Formats: A Stream Contract for Codex CLI in Team Pipelines](https://dev.to/devx_6522/one-flag-two-formats-a-stream-contract-for-codex-cli-in-team-pipelines-2o32)
+- [Stop AI Coding Agents from Breaking Production: Cloud-Specific CLAUDE.md Guardrails for AWS, GCP &amp; Cloudflare](https://dev.to/_8997375d75758b36a5cd/stop-ai-coding-agents-from-breaking-production-cloud-specific-claudemd-guardrails-for-aws-gcp--2aci)
+- [Why Does Windows Have Both Program Files and Program Files &lpar;x86&rpar;?](https://dev.to/vipusrihar/why-does-windows-have-both-program-files-and-program-files-x86-26og)
+- [Is Cursor Free in 2026? What the Free Plan Did in Our Test](https://dev.to/aladdinx/is-cursor-free-in-2026-what-the-free-plan-did-in-our-test-3lm3)
+- [Voice agents that answer in the wrong language: notes from a 212-turn eval](https://dev.to/bytetrooper/voice-agents-that-answer-in-the-wrong-language-notes-from-a-212-turn-eval-5h7a)
 <!-- BLOG-POST-LIST:END -->
 
