@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Stop AI Coding Agents from Breaking Production: Cloud-Specific CLAUDE.md Guardrails for AWS, GCP &amp; Cloudflare](https://dev.to/_8997375d75758b36a5cd/stop-ai-coding-agents-from-breaking-production-cloud-specific-claudemd-guardrails-for-aws-gcp--2aci)
-- [Why Does Windows Have Both Program Files and Program Files &lpar;x86&rpar;?](https://dev.to/vipusrihar/why-does-windows-have-both-program-files-and-program-files-x86-26og)
-- [Is Cursor Free in 2026? What the Free Plan Did in Our Test](https://dev.to/aladdinx/is-cursor-free-in-2026-what-the-free-plan-did-in-our-test-3lm3)
-- [Voice agents that answer in the wrong language: notes from a 212-turn eval](https://dev.to/bytetrooper/voice-agents-that-answer-in-the-wrong-language-notes-from-a-212-turn-eval-5h7a)
+- [I Gave Claude Code a Cloud Browser. Here&#39;s What Happened.](https://dev.to/kevin_menesesgonzlez/i-gave-claude-code-a-cloud-browser-heres-what-happened-5bj8)
+- [Stop Letting an LLM Decide What a Switch Statement Should](https://dev.to/marcin_wylot/stop-letting-an-llm-decide-what-a-switch-statement-should-58g2)
+- [Vibecoding in the Field: The Users Who Stopped Waiting for Software](https://dev.to/korayyalcin/vibecoding-in-the-field-the-users-who-stopped-waiting-for-software-533m)
+- [You Know How to Solve It: Can You Talk It Out? How to Think Out Loud in Technical Interviews](https://dev.to/dinesh_ojha_b237ca884685e/you-know-how-to-solve-it-can-you-talk-it-out-how-to-think-out-loud-in-technical-interviews-57d9)
 <!-- BLOG-POST-LIST:END -->
 
