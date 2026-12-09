@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Azure API Management: Exposed Credentials May Remain Valid After the Fix](https://dev.to/tmgsvn/azure-api-management-exposed-credentials-may-remain-valid-after-the-fix-19ai)
-- [Claude Skills Cut Input Tokens by 91–94% — But Only If You Write the Description Right](https://dev.to/peng_zhou_502d2d972ff7418/claude-skills-cut-input-tokens-by-91-94-but-only-if-you-write-the-description-right-4f8e)
-- [Blind-Spot Alerts, Measured: I Expected absent&lpar;&rpar; to Take Five Minutes](https://dev.to/ezrazhao/blind-spot-alerts-measured-i-expected-absent-to-take-five-minutes-dn3)
-- [We Passively Audited 437 Public MCP Servers &amp; A2A Agents: 95.7% Lack Cryptographic Artifact Digests](https://dev.to/khoap1220hue/we-passively-audited-437-public-mcp-servers-a2a-agents-957-lack-cryptographic-artifact-digests-fp4)
+- [The Vibration API in JavaScript: Make Phones Buzz with One Line of Code](https://dev.to/arhan_khan/the-vibration-api-in-javascript-make-phones-buzz-with-one-line-of-code-4amp)
+- [k-Anonymity password breach checks in 20 lines: SHA-1 range queries, response padding and the fallback we&#39;re not proud of](https://dev.to/404vpn/k-anonymity-password-breach-checks-in-20-lines-sha-1-range-queries-response-padding-and-the-5gd5)
+- [Business Day Calculation with Holidays: Designing a Calendar Service](https://dev.to/daniel_cruz_aaf7dd957e107/business-day-calculation-with-holidays-designing-a-calendar-service-7aj)
+- [When the PDF Viewer Renders HTML: An XSS in ownCloud oCIS and OpenCloud](https://dev.to/zerox80/when-the-pdf-viewer-renders-html-an-xss-in-owncloud-ocis-and-opencloud-34i2)
 <!-- BLOG-POST-LIST:END -->
 
