@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [I Gave Claude Code a Cloud Browser. Here&#39;s What Happened.](https://dev.to/kevin_menesesgonzlez/i-gave-claude-code-a-cloud-browser-heres-what-happened-5bj8)
-- [Stop Letting an LLM Decide What a Switch Statement Should](https://dev.to/marcin_wylot/stop-letting-an-llm-decide-what-a-switch-statement-should-58g2)
-- [Vibecoding in the Field: The Users Who Stopped Waiting for Software](https://dev.to/korayyalcin/vibecoding-in-the-field-the-users-who-stopped-waiting-for-software-533m)
-- [You Know How to Solve It: Can You Talk It Out? How to Think Out Loud in Technical Interviews](https://dev.to/dinesh_ojha_b237ca884685e/you-know-how-to-solve-it-can-you-talk-it-out-how-to-think-out-loud-in-technical-interviews-57d9)
+- [Azure API Management: Exposed Credentials May Remain Valid After the Fix](https://dev.to/tmgsvn/azure-api-management-exposed-credentials-may-remain-valid-after-the-fix-19ai)
+- [Claude Skills Cut Input Tokens by 91–94% — But Only If You Write the Description Right](https://dev.to/peng_zhou_502d2d972ff7418/claude-skills-cut-input-tokens-by-91-94-but-only-if-you-write-the-description-right-4f8e)
+- [Blind-Spot Alerts, Measured: I Expected absent&lpar;&rpar; to Take Five Minutes](https://dev.to/ezrazhao/blind-spot-alerts-measured-i-expected-absent-to-take-five-minutes-dn3)
+- [We Passively Audited 437 Public MCP Servers &amp; A2A Agents: 95.7% Lack Cryptographic Artifact Digests](https://dev.to/khoap1220hue/we-passively-audited-437-public-mcp-servers-a2a-agents-957-lack-cryptographic-artifact-digests-fp4)
 <!-- BLOG-POST-LIST:END -->
 
