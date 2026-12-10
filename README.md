@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [--read-only still advertised seven write tools in tools/list](https://dev.to/alvin_xiao_6aef4959f6e4f3/-read-only-still-advertised-seven-write-tools-in-toolslist-58j6)
-- [The Future of Voice Interfaces in Web Applications](https://dev.to/voice_developer/the-future-of-voice-interfaces-in-web-applications-2ng3)
-- [Serving Inkling 2 Mini with SGLang on one RTX 5090: the build, the memory flag and the tool guard](https://dev.to/inferencekey/serving-inkling-2-mini-with-sglang-on-one-rtx-5090-the-build-the-memory-flag-and-the-tool-guard-lka)
-- [One amp-hour of brine electrolysis: 6.62g chlorine and 7.46g NaOH, computed](https://dev.to/surendrasinghkamboj/one-amp-hour-of-brine-electrolysis-662g-chlorine-and-746g-naoh-computed-kkm)
+- [框架无关 Headless UI 组件库 XiHan.UI v6.0.0 正式发布](https://dev.to/zhaifanhua/kuang-jia-wu-guan-headless-ui-zu-jian-ku-xihanui-v600-zheng-shi-fa-bu-5a9g)
+- [Free Google Apps Script tools that automate webhook logging and calendar events](https://dev.to/aibizautomation/free-google-apps-script-tools-that-automate-webhook-logging-and-calendar-events-4a1g)
+- [Your Binning Cutover Learned the Test Row: A Six-Value Migration Check](https://dev.to/techpy_768/your-binning-cutover-learned-the-test-row-a-six-value-migration-check-lbd)
+- [A vault with no backend: Web Crypto, a 6-digit PIN, and Google Drive&#39;s appdata folder](https://dev.to/codewithfigo/a-vault-with-no-backend-web-crypto-a-6-digit-pin-and-google-drives-appdata-folder-4jn1)
 <!-- BLOG-POST-LIST:END -->
 
