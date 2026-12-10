@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [The Vibration API in JavaScript: Make Phones Buzz with One Line of Code](https://dev.to/arhan_khan/the-vibration-api-in-javascript-make-phones-buzz-with-one-line-of-code-4amp)
-- [k-Anonymity password breach checks in 20 lines: SHA-1 range queries, response padding and the fallback we&#39;re not proud of](https://dev.to/404vpn/k-anonymity-password-breach-checks-in-20-lines-sha-1-range-queries-response-padding-and-the-5gd5)
-- [Business Day Calculation with Holidays: Designing a Calendar Service](https://dev.to/daniel_cruz_aaf7dd957e107/business-day-calculation-with-holidays-designing-a-calendar-service-7aj)
-- [When the PDF Viewer Renders HTML: An XSS in ownCloud oCIS and OpenCloud](https://dev.to/zerox80/when-the-pdf-viewer-renders-html-an-xss-in-owncloud-ocis-and-opencloud-34i2)
+- [--read-only still advertised seven write tools in tools/list](https://dev.to/alvin_xiao_6aef4959f6e4f3/-read-only-still-advertised-seven-write-tools-in-toolslist-58j6)
+- [The Future of Voice Interfaces in Web Applications](https://dev.to/voice_developer/the-future-of-voice-interfaces-in-web-applications-2ng3)
+- [Serving Inkling 2 Mini with SGLang on one RTX 5090: the build, the memory flag and the tool guard](https://dev.to/inferencekey/serving-inkling-2-mini-with-sglang-on-one-rtx-5090-the-build-the-memory-flag-and-the-tool-guard-lka)
+- [One amp-hour of brine electrolysis: 6.62g chlorine and 7.46g NaOH, computed](https://dev.to/surendrasinghkamboj/one-amp-hour-of-brine-electrolysis-662g-chlorine-and-746g-naoh-computed-kkm)
 <!-- BLOG-POST-LIST:END -->
 
