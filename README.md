@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Smart Customer Discovery for SaaS Founders: A Decision Guide to Choosing the Right Framework](https://dev.to/vandney_dubey_81a4a6d5f14/smart-customer-discovery-for-saas-founders-a-decision-guide-to-choosing-the-right-framework-1ad4)
-- [From reading an ECU file to writing one: what the app can now do on EMS3132](https://dev.to/datrix/from-reading-an-ecu-file-to-writing-one-what-the-app-can-now-do-on-ems3132-4be9)
-- [Choosing Memory for an Autonomous Agent: A Practical Design Checklist](https://dev.to/plur9/choosing-memory-for-an-autonomous-agent-a-practical-design-checklist-15bn)
-- [A JSON parser leaves no service banner: measuring orjson risk through software inventory](https://dev.to/ioneyrezende/a-json-parser-leaves-no-service-banner-measuring-orjson-risk-through-software-inventory-4lcg)
+- [Stork results describe 1,137 indexed management surfaces](https://dev.to/onaeiuspkz/stork-results-describe-1137-indexed-management-surfaces-2fn2)
+- [Cómo identificar rastreadores de IA en los logs de tu web](https://dev.to/pixelclip/como-identificar-rastreadores-de-ia-en-los-logs-de-tu-web-1ha1)
+- [Open EV Lease, UK 4% BiK Salary Sacrifice &amp; Home Charger Benchmark &lpar;14 Countries&rpar;: Free JSON API &amp; Remote MCP Server](https://dev.to/evlease/open-ev-lease-uk-4-bik-salary-sacrifice-home-charger-benchmark-14-countries-free-json-api--3a8l)
+- [Site cost and safety flags in Apps Script, from the daily reports the foreman already sends](https://dev.to/aibizautomation/site-cost-and-safety-flags-in-apps-script-from-the-daily-reports-the-foreman-already-sends-22i1)
 <!-- BLOG-POST-LIST:END -->
 
