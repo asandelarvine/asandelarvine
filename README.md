@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Stop Committing Large Files to Git: A Simple Guide to Git LFS](https://dev.to/ankushppie/stop-committing-large-files-to-git-a-simple-guide-to-git-lfs-1eik)
-- [Stop AI Agents From Over-Searching: Inference-Time Stopping &amp; Cost Control](https://dev.to/phantom-byte/stop-ai-agents-from-over-searching-inference-time-stopping-cost-control-1287)
-- [Why Rust Over C++ for Native and Wasm: SpriteStudio&#39;s 7-Engine 2D Core](https://dev.to/tnaruto/why-rust-over-c-for-native-and-wasm-spritestudios-7-engine-2d-core-nh)
-- [Flutter, React Native, Ionic, KMP, MAUI: I Looked at the Data So You Can Stop Arguing](https://dev.to/roubachof/flutter-react-native-ionic-kmp-maui-i-looked-at-the-data-so-you-can-stop-arguing-al1)
+- [Smart Customer Discovery for SaaS Founders: A Decision Guide to Choosing the Right Framework](https://dev.to/vandney_dubey_81a4a6d5f14/smart-customer-discovery-for-saas-founders-a-decision-guide-to-choosing-the-right-framework-1ad4)
+- [From reading an ECU file to writing one: what the app can now do on EMS3132](https://dev.to/datrix/from-reading-an-ecu-file-to-writing-one-what-the-app-can-now-do-on-ems3132-4be9)
+- [Choosing Memory for an Autonomous Agent: A Practical Design Checklist](https://dev.to/plur9/choosing-memory-for-an-autonomous-agent-a-practical-design-checklist-15bn)
+- [A JSON parser leaves no service banner: measuring orjson risk through software inventory](https://dev.to/ioneyrezende/a-json-parser-leaves-no-service-banner-measuring-orjson-risk-through-software-inventory-4lcg)
 <!-- BLOG-POST-LIST:END -->
 
