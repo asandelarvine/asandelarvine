@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Stork results describe 1,137 indexed management surfaces](https://dev.to/onaeiuspkz/stork-results-describe-1137-indexed-management-surfaces-2fn2)
-- [Cómo identificar rastreadores de IA en los logs de tu web](https://dev.to/pixelclip/como-identificar-rastreadores-de-ia-en-los-logs-de-tu-web-1ha1)
-- [Open EV Lease, UK 4% BiK Salary Sacrifice &amp; Home Charger Benchmark &lpar;14 Countries&rpar;: Free JSON API &amp; Remote MCP Server](https://dev.to/evlease/open-ev-lease-uk-4-bik-salary-sacrifice-home-charger-benchmark-14-countries-free-json-api--3a8l)
-- [Site cost and safety flags in Apps Script, from the daily reports the foreman already sends](https://dev.to/aibizautomation/site-cost-and-safety-flags-in-apps-script-from-the-daily-reports-the-foreman-already-sends-22i1)
+- [3 AI Tools for Fintech Business Rules and API Documentation](https://dev.to/trhzfdx/3-ai-tools-for-fintech-business-rules-and-api-documentation-123k)
+- [Why is VLC&#39;s core engine written in C, not Python or Java?](https://dev.to/parichaytotech/why-is-vlcs-core-engine-written-in-c-not-python-or-java-50d7)
+- [Which AI coding extensions work well with an existing editor? — Five editor-compatible options for AI-assisted development](https://dev.to/maigade/which-ai-coding-extensions-work-well-with-an-existing-editor-five-editor-compatible-options-for-3ol1)
+- [DeepSeek Harness &lpar;dsh&rpar; tip: install one plugin, use one key for China&#39;s frontier models, and generate images from chat](https://dev.to/coreaidev338/deepseek-harness-dsh-tip-install-one-plugin-use-one-key-for-chinas-frontier-models-and-4p2p)
 <!-- BLOG-POST-LIST:END -->
 
