@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [3 AI Tools for Fintech Business Rules and API Documentation](https://dev.to/trhzfdx/3-ai-tools-for-fintech-business-rules-and-api-documentation-123k)
-- [Why is VLC&#39;s core engine written in C, not Python or Java?](https://dev.to/parichaytotech/why-is-vlcs-core-engine-written-in-c-not-python-or-java-50d7)
-- [Which AI coding extensions work well with an existing editor? — Five editor-compatible options for AI-assisted development](https://dev.to/maigade/which-ai-coding-extensions-work-well-with-an-existing-editor-five-editor-compatible-options-for-3ol1)
-- [DeepSeek Harness &lpar;dsh&rpar; tip: install one plugin, use one key for China&#39;s frontier models, and generate images from chat](https://dev.to/coreaidev338/deepseek-harness-dsh-tip-install-one-plugin-use-one-key-for-chinas-frontier-models-and-4p2p)
+- [SCP vs SFTP in Modern OpenSSH: What Actually Changes?](https://dev.to/bush_ccbf6c336963d71d742c/scp-vs-sftp-in-modern-openssh-what-actually-changes-24hk)
+- [Restarting SSH on Linux Without Locking Yourself Out](https://dev.to/bush_ccbf6c336963d71d742c/restarting-ssh-on-linux-without-locking-yourself-out-c4d)
+- [&quot;AI Agents Don&#39;t Hack Anything. Their Tools Do. &lpar;So Watch the Tools&rpar;&quot;](https://dev.to/windexm/ai-agents-dont-hack-anything-their-tools-do-so-watch-the-tools-2f5a)
+- [GitHub OIDC to AWS: New Repos Send a Different sub. Test Your Trust Policy](https://dev.to/hongwoo/github-oidc-to-aws-new-repos-send-a-different-sub-test-your-trust-policy-430o)
 <!-- BLOG-POST-LIST:END -->
 
