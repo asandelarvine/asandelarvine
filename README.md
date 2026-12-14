@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [SCP vs SFTP in Modern OpenSSH: What Actually Changes?](https://dev.to/bush_ccbf6c336963d71d742c/scp-vs-sftp-in-modern-openssh-what-actually-changes-24hk)
-- [Restarting SSH on Linux Without Locking Yourself Out](https://dev.to/bush_ccbf6c336963d71d742c/restarting-ssh-on-linux-without-locking-yourself-out-c4d)
-- [&quot;AI Agents Don&#39;t Hack Anything. Their Tools Do. &lpar;So Watch the Tools&rpar;&quot;](https://dev.to/windexm/ai-agents-dont-hack-anything-their-tools-do-so-watch-the-tools-2f5a)
-- [GitHub OIDC to AWS: New Repos Send a Different sub. Test Your Trust Policy](https://dev.to/hongwoo/github-oidc-to-aws-new-repos-send-a-different-sub-test-your-trust-policy-430o)
+- [Building a Discovery Layer for Telegram Communities](https://dev.to/tgramlink/building-a-discovery-layer-for-telegram-communities-2mf1)
+- [Upgrading ShareFile Storage Zones Controller safely for CVE-2026-130604](https://dev.to/facilishz/upgrading-sharefile-storage-zones-controller-safely-for-cve-2026-130604-2eko)
+- [The holder count answers a question nobody asked: subtract the pool first](https://dev.to/autocatsol/the-holder-count-answers-a-question-nobody-asked-subtract-the-pool-first-3n1j)
+- [Parallel tool calls with Claude: run them concurrently and return every result in one message](https://dev.to/agentwrightapp/parallel-tool-calls-with-claude-run-them-concurrently-and-return-every-result-in-one-message-26ak)
 <!-- BLOG-POST-LIST:END -->
 
