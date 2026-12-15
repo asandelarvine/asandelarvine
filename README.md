@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Building a Discovery Layer for Telegram Communities](https://dev.to/tgramlink/building-a-discovery-layer-for-telegram-communities-2mf1)
-- [Upgrading ShareFile Storage Zones Controller safely for CVE-2026-130604](https://dev.to/facilishz/upgrading-sharefile-storage-zones-controller-safely-for-cve-2026-130604-2eko)
-- [The holder count answers a question nobody asked: subtract the pool first](https://dev.to/autocatsol/the-holder-count-answers-a-question-nobody-asked-subtract-the-pool-first-3n1j)
-- [Parallel tool calls with Claude: run them concurrently and return every result in one message](https://dev.to/agentwrightapp/parallel-tool-calls-with-claude-run-them-concurrently-and-return-every-result-in-one-message-26ak)
+- [I built 26 PDF and image tools that never upload your files &lpar;and tests that prove it&rpar;](https://dev.to/faidterence/i-built-26-pdf-and-image-tools-that-never-upload-your-files-and-tests-that-prove-it-4lim)
+- [How to Design Real-Time Data Pipelines Without Overloading the Database](https://dev.to/devico-solutions/how-to-design-real-time-data-pipelines-without-overloading-the-database-233a)
+- [Our AI Classifier Caught Every Malicious Operator. It Also Caught Every Honest One](https://dev.to/ayush_singh321/our-ai-classifier-caught-every-malicious-operator-it-also-caught-every-honest-one-41m0)
+- [What a 10/10 Field Test Actually Proves &lpar;and What It Doesn&#39;t&rpar;](https://dev.to/debashish_ghosal/what-a-1010-field-test-actually-proves-and-what-it-doesnt-io5)
 <!-- BLOG-POST-LIST:END -->
 
