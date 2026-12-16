@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [I Tried Finding the Right AI Tool, But Got More Confused](https://dev.to/ayush_raturi_e5f2c503c266/i-tried-finding-the-right-ai-tool-but-got-more-confused-2jci)
-- [Nobody Orders the Documentation ☕](https://dev.to/thethirdcup/nobody-orders-the-documentation-1m1o)
-- [🎄 Merry Christmas in Advance – Pure CSS Art ✨](https://dev.to/startupcafe/merry-christmas-in-advance-pure-css-art-90c)
-- [6 Best AI Observability Platforms](https://dev.to/therealmrmumba/6-best-ai-observability-platforms-6jc)
+- [Diff Two Model-Authorization Payloads: A Normalization Decision Tree](https://dev.to/devpy_9520/diff-two-model-authorization-payloads-a-normalization-decision-tree-3h57)
+- [If your rollback plan is revert production. That&#39;s a problem.](https://dev.to/rolloutlab/if-your-rollback-plan-is-revert-production-thats-a-problem-4oan)
+- [S3 to Redshift Without COPY or a Manifest: A Hands-On Incremental File Sync](https://dev.to/shubham_olake/s3-to-redshift-without-copy-or-a-manifest-a-hands-on-incremental-file-sync-4cfi)
+- [ClickHouse Managed Postgres vs Aurora Serverless](https://dev.to/database-engineering/clickhouse-managed-postgres-vs-aurora-serverless-lpd)
 <!-- BLOG-POST-LIST:END -->
 
