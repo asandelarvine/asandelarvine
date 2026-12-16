@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [I built 26 PDF and image tools that never upload your files &lpar;and tests that prove it&rpar;](https://dev.to/faidterence/i-built-26-pdf-and-image-tools-that-never-upload-your-files-and-tests-that-prove-it-4lim)
-- [How to Design Real-Time Data Pipelines Without Overloading the Database](https://dev.to/devico-solutions/how-to-design-real-time-data-pipelines-without-overloading-the-database-233a)
-- [Our AI Classifier Caught Every Malicious Operator. It Also Caught Every Honest One](https://dev.to/ayush_singh321/our-ai-classifier-caught-every-malicious-operator-it-also-caught-every-honest-one-41m0)
-- [What a 10/10 Field Test Actually Proves &lpar;and What It Doesn&#39;t&rpar;](https://dev.to/debashish_ghosal/what-a-1010-field-test-actually-proves-and-what-it-doesnt-io5)
+- [I Tried Finding the Right AI Tool, But Got More Confused](https://dev.to/ayush_raturi_e5f2c503c266/i-tried-finding-the-right-ai-tool-but-got-more-confused-2jci)
+- [Nobody Orders the Documentation ☕](https://dev.to/thethirdcup/nobody-orders-the-documentation-1m1o)
+- [🎄 Merry Christmas in Advance – Pure CSS Art ✨](https://dev.to/startupcafe/merry-christmas-in-advance-pure-css-art-90c)
+- [6 Best AI Observability Platforms](https://dev.to/therealmrmumba/6-best-ai-observability-platforms-6jc)
 <!-- BLOG-POST-LIST:END -->
 
