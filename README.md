@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Don&#39;t trust us: check what an encrypted journal&#39;s server receives](https://dev.to/tacet_ink/dont-trust-us-check-what-an-encrypted-journals-server-receives-3p12)
-- [How to Check if AI Shopping Assistants Show Your Shopify Store](https://dev.to/devaland/how-to-check-if-ai-shopping-assistants-show-your-shopify-store-4com)
-- [YouTube&#39;s upload limit is 100 videos a day, not 10,000 units](https://dev.to/publora/youtubes-upload-limit-is-100-videos-a-day-not-10000-units-a24)
-- [A Backend for Webflow Forms: Take Over a Form and Keep Its States](https://dev.to/stagepass_one/a-backend-for-webflow-forms-take-over-a-form-and-keep-its-states-gka)
+- [Five voice cloning providers now limit who can buy a clone at all.](https://dev.to/technaom/five-voice-cloning-providers-now-limit-who-can-buy-a-clone-at-all-5319)
+- [Diff a Model Editor Snapshot: Grants, Enabled, and Access](https://dev.to/gitpy_4124/diff-a-model-editor-snapshot-grants-enabled-and-access-37f8)
+- [CVE-2026-150630: Why a Two-Decade-Old Handler Path Still Needs a Patch](https://dev.to/andreagomez/cve-2026-150630-why-a-two-decade-old-handler-path-still-needs-a-patch-2nef)
+- [Measure each agent step and gate sensitive data](https://dev.to/conorbronsdon/measure-each-agent-step-and-gate-sensitive-data-45l)
 <!-- BLOG-POST-LIST:END -->
 
