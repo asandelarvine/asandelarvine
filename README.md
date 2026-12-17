@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Five voice cloning providers now limit who can buy a clone at all.](https://dev.to/technaom/five-voice-cloning-providers-now-limit-who-can-buy-a-clone-at-all-5319)
-- [Diff a Model Editor Snapshot: Grants, Enabled, and Access](https://dev.to/gitpy_4124/diff-a-model-editor-snapshot-grants-enabled-and-access-37f8)
-- [CVE-2026-150630: Why a Two-Decade-Old Handler Path Still Needs a Patch](https://dev.to/andreagomez/cve-2026-150630-why-a-two-decade-old-handler-path-still-needs-a-patch-2nef)
-- [Measure each agent step and gate sensitive data](https://dev.to/conorbronsdon/measure-each-agent-step-and-gate-sensitive-data-45l)
+- [Quant Interviews by Firm: Rounds at 8 Trading Firms](https://dev.to/academicquant/quant-interviews-by-firm-rounds-at-8-trading-firms-mf7)
+- [Building a Self-Hosted BGP Looking Glass for Your Leased IPv4 /24 with Alice-LG](https://dev.to/ipye_com/building-a-self-hosted-bgp-looking-glass-for-your-leased-ipv4-24-with-alice-lg-2pi0)
+- [Managing Address Inventory for a Leased IPv4 /24 in Nautobot IPAM](https://dev.to/ipye_com/managing-address-inventory-for-a-leased-ipv4-24-in-nautobot-ipam-5h14)
+- [A boundary-tested break-even calculation for a weekend craft fair](https://dev.to/typoworx-com/a-boundary-tested-break-even-calculation-for-a-weekend-craft-fair-2cc3)
 <!-- BLOG-POST-LIST:END -->
 
