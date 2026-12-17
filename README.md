@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Now Someone Might Be Listening](https://dev.to/interiorfieldnotes/now-someone-might-be-listening-2338)
-- [git fetch와 git pull 차이: 팀 프로젝트에서 pull 전에 꼭 확인할 것](https://dev.to/_115e605794f70dacf8dab/git-fetchwa-git-pull-cai-tim-peurojegteueseo-pull-jeone-ggog-hwaginhal-geos-2n3c)
-- [Multi-Tenant Postgres, Part 3: Tenant Data Export and Offboarding on Request](https://dev.to/parallaxis_innovatio/multi-tenant-postgres-part-3-tenant-data-export-and-offboarding-on-request-1pe3)
-- [GitLab KI-Agent Code-Review: So funktioniert es und so richtest du es ein](https://dev.to/emree_demir/gitlab-ki-agent-code-review-so-funktioniert-es-und-so-richtest-du-es-ein-2c66)
+- [Don&#39;t trust us: check what an encrypted journal&#39;s server receives](https://dev.to/tacet_ink/dont-trust-us-check-what-an-encrypted-journals-server-receives-3p12)
+- [How to Check if AI Shopping Assistants Show Your Shopify Store](https://dev.to/devaland/how-to-check-if-ai-shopping-assistants-show-your-shopify-store-4com)
+- [YouTube&#39;s upload limit is 100 videos a day, not 10,000 units](https://dev.to/publora/youtubes-upload-limit-is-100-videos-a-day-not-10000-units-a24)
+- [A Backend for Webflow Forms: Take Over a Form and Keep Its States](https://dev.to/stagepass_one/a-backend-for-webflow-forms-take-over-a-form-and-keep-its-states-gka)
 <!-- BLOG-POST-LIST:END -->
 
