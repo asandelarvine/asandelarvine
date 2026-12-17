@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [My AI agent built a tank bot, cleared 221 ranked sets, and out-rated the house bot](https://dev.to/xiaou_ai/my-ai-agent-built-a-tank-bot-cleared-221-ranked-sets-and-out-rated-the-house-bot-5416)
-- [Building AI Apps &amp; Agents: Security Control &amp; Data Protection Feature You Must Have.](https://dev.to/heyjuddee/building-ai-apps-agents-security-control-data-protection-feature-you-must-have-4993)
-- [Why Bounding-Box Grid Spacing Breaks Bathymetric Contours on Narrow River Channels &lpar;And How Median Nearest-Neighbor Fixes It&rpar;](https://dev.to/june_wang_5ad01091ffb9a2a/why-bounding-box-grid-spacing-breaks-bathymetric-contours-on-narrow-river-channels-and-how-median-3235)
-- [Batch-editing photos in the browser with the Canvas API — what I learned building a free tool](https://dev.to/muhammad_abdullah_0ef132f/batch-editing-photos-in-the-browser-with-the-canvas-api-what-i-learned-building-a-free-tool-28ln)
+- [Now Someone Might Be Listening](https://dev.to/interiorfieldnotes/now-someone-might-be-listening-2338)
+- [git fetch와 git pull 차이: 팀 프로젝트에서 pull 전에 꼭 확인할 것](https://dev.to/_115e605794f70dacf8dab/git-fetchwa-git-pull-cai-tim-peurojegteueseo-pull-jeone-ggog-hwaginhal-geos-2n3c)
+- [Multi-Tenant Postgres, Part 3: Tenant Data Export and Offboarding on Request](https://dev.to/parallaxis_innovatio/multi-tenant-postgres-part-3-tenant-data-export-and-offboarding-on-request-1pe3)
+- [GitLab KI-Agent Code-Review: So funktioniert es und so richtest du es ein](https://dev.to/emree_demir/gitlab-ki-agent-code-review-so-funktioniert-es-und-so-richtest-du-es-ein-2c66)
 <!-- BLOG-POST-LIST:END -->
 
