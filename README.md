@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Diff Two Model-Authorization Payloads: A Normalization Decision Tree](https://dev.to/devpy_9520/diff-two-model-authorization-payloads-a-normalization-decision-tree-3h57)
-- [If your rollback plan is revert production. That&#39;s a problem.](https://dev.to/rolloutlab/if-your-rollback-plan-is-revert-production-thats-a-problem-4oan)
-- [S3 to Redshift Without COPY or a Manifest: A Hands-On Incremental File Sync](https://dev.to/shubham_olake/s3-to-redshift-without-copy-or-a-manifest-a-hands-on-incremental-file-sync-4cfi)
-- [ClickHouse Managed Postgres vs Aurora Serverless](https://dev.to/database-engineering/clickhouse-managed-postgres-vs-aurora-serverless-lpd)
+- [My AI agent built a tank bot, cleared 221 ranked sets, and out-rated the house bot](https://dev.to/xiaou_ai/my-ai-agent-built-a-tank-bot-cleared-221-ranked-sets-and-out-rated-the-house-bot-5416)
+- [Building AI Apps &amp; Agents: Security Control &amp; Data Protection Feature You Must Have.](https://dev.to/heyjuddee/building-ai-apps-agents-security-control-data-protection-feature-you-must-have-4993)
+- [Why Bounding-Box Grid Spacing Breaks Bathymetric Contours on Narrow River Channels &lpar;And How Median Nearest-Neighbor Fixes It&rpar;](https://dev.to/june_wang_5ad01091ffb9a2a/why-bounding-box-grid-spacing-breaks-bathymetric-contours-on-narrow-river-channels-and-how-median-3235)
+- [Batch-editing photos in the browser with the Canvas API — what I learned building a free tool](https://dev.to/muhammad_abdullah_0ef132f/batch-editing-photos-in-the-browser-with-the-canvas-api-what-i-learned-building-a-free-tool-28ln)
 <!-- BLOG-POST-LIST:END -->
 
