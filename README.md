@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Quant Interviews by Firm: Rounds at 8 Trading Firms](https://dev.to/academicquant/quant-interviews-by-firm-rounds-at-8-trading-firms-mf7)
-- [Building a Self-Hosted BGP Looking Glass for Your Leased IPv4 /24 with Alice-LG](https://dev.to/ipye_com/building-a-self-hosted-bgp-looking-glass-for-your-leased-ipv4-24-with-alice-lg-2pi0)
-- [Managing Address Inventory for a Leased IPv4 /24 in Nautobot IPAM](https://dev.to/ipye_com/managing-address-inventory-for-a-leased-ipv4-24-in-nautobot-ipam-5h14)
-- [A boundary-tested break-even calculation for a weekend craft fair](https://dev.to/typoworx-com/a-boundary-tested-break-even-calculation-for-a-weekend-craft-fair-2cc3)
+- [Building a 3-Minute Bilingual Interactive Fantasy Story with a 3D Sea of Lanterns](https://dev.to/psychometryforest/building-a-3-minute-bilingual-interactive-fantasy-story-with-a-3d-sea-of-lanterns-356e)
+- [A shell that answers for a network: three fixes from a day of making bssh speak like dash](https://dev.to/ilya_mozerov_867dbdd91feb/a-shell-that-answers-for-a-network-three-fixes-from-a-day-of-making-bssh-speak-like-dash-3il5)
+- [The marketplace math nobody checks: what you actually keep after fees, VAT, ads and withholding](https://dev.to/pixelnotestudio/the-marketplace-math-nobody-checks-what-you-actually-keep-after-fees-vat-ads-and-withholding-5fa4)
+- [Self-Hosted Alternative to Cloud Coding Agents: Run Claude Code, Codex and Antigravity Locally and Control Them From Your Phone](https://dev.to/hugo-lange/self-hosted-alternative-to-cloud-coding-agents-run-claude-code-codex-and-antigravity-locally-and-4hk3)
 <!-- BLOG-POST-LIST:END -->
 
