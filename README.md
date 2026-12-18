@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [The Brunner–Munzel Test: Of Two Randomly Drawn Values, Which Group Is More Likely to Be Larger?](https://dev.to/landisaac1/the-brunner-munzel-test-of-two-randomly-drawn-values-which-group-is-more-likely-to-be-larger-2lp9)
-- [Shopware 6.7: weniger Telemetrie mit meinem kostenlosen Antispy-Plugin](https://dev.to/stefan-freelancer/shopware-67-weniger-telemetrie-mit-meinem-kostenlosen-antispy-plugin-56m2)
-- [Build a C# AI Agent with Microsoft Agent Framework and MCP](https://dev.to/najeebullah/build-a-c-ai-agent-with-microsoft-agent-framework-and-mcp-1800)
-- [When does a free trial end? The date math behind the cancel-by day](https://dev.to/ricco020/when-does-a-free-trial-end-the-date-math-behind-the-cancel-by-day-26dj)
+- [Why we built a cloud computer around the agent loop](https://dev.to/pdonohoe/why-we-built-a-cloud-computer-around-the-agent-loop-1nk5)
+- [AI sales agent contention: simulating a shared CRM rate limit with Claude](https://dev.to/kimolsen/ai-sales-agent-contention-simulating-a-shared-crm-rate-limit-with-claude-3nod)
+- [Your RAG Assistant Passed the Demo. Would It Pass a Release Gate?](https://dev.to/javier_de_la_fuente_casal/your-rag-assistant-passed-the-demo-would-it-pass-a-release-gate-973)
+- [Why I rebuilt Apple Health’s sleep chart in React Native](https://dev.to/ddxkalin/why-i-rebuilt-apple-healths-sleep-chart-in-react-native-27eb)
 <!-- BLOG-POST-LIST:END -->
 
