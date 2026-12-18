@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Building a 3-Minute Bilingual Interactive Fantasy Story with a 3D Sea of Lanterns](https://dev.to/psychometryforest/building-a-3-minute-bilingual-interactive-fantasy-story-with-a-3d-sea-of-lanterns-356e)
-- [A shell that answers for a network: three fixes from a day of making bssh speak like dash](https://dev.to/ilya_mozerov_867dbdd91feb/a-shell-that-answers-for-a-network-three-fixes-from-a-day-of-making-bssh-speak-like-dash-3il5)
-- [The marketplace math nobody checks: what you actually keep after fees, VAT, ads and withholding](https://dev.to/pixelnotestudio/the-marketplace-math-nobody-checks-what-you-actually-keep-after-fees-vat-ads-and-withholding-5fa4)
-- [Self-Hosted Alternative to Cloud Coding Agents: Run Claude Code, Codex and Antigravity Locally and Control Them From Your Phone](https://dev.to/hugo-lange/self-hosted-alternative-to-cloud-coding-agents-run-claude-code-codex-and-antigravity-locally-and-4hk3)
+- [The Brunner–Munzel Test: Of Two Randomly Drawn Values, Which Group Is More Likely to Be Larger?](https://dev.to/landisaac1/the-brunner-munzel-test-of-two-randomly-drawn-values-which-group-is-more-likely-to-be-larger-2lp9)
+- [Shopware 6.7: weniger Telemetrie mit meinem kostenlosen Antispy-Plugin](https://dev.to/stefan-freelancer/shopware-67-weniger-telemetrie-mit-meinem-kostenlosen-antispy-plugin-56m2)
+- [Build a C# AI Agent with Microsoft Agent Framework and MCP](https://dev.to/najeebullah/build-a-c-ai-agent-with-microsoft-agent-framework-and-mcp-1800)
+- [When does a free trial end? The date math behind the cancel-by day](https://dev.to/ricco020/when-does-a-free-trial-end-the-date-math-behind-the-cancel-by-day-26dj)
 <!-- BLOG-POST-LIST:END -->
 
