@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Why we built a cloud computer around the agent loop](https://dev.to/pdonohoe/why-we-built-a-cloud-computer-around-the-agent-loop-1nk5)
-- [AI sales agent contention: simulating a shared CRM rate limit with Claude](https://dev.to/kimolsen/ai-sales-agent-contention-simulating-a-shared-crm-rate-limit-with-claude-3nod)
-- [Your RAG Assistant Passed the Demo. Would It Pass a Release Gate?](https://dev.to/javier_de_la_fuente_casal/your-rag-assistant-passed-the-demo-would-it-pass-a-release-gate-973)
-- [Why I rebuilt Apple Health’s sleep chart in React Native](https://dev.to/ddxkalin/why-i-rebuilt-apple-healths-sleep-chart-in-react-native-27eb)
+- [Query live ethereum with plain SQL: one HTTP GET, pay under a tenth of a cent with x402](https://dev.to/llmrt/query-live-ethereum-with-plain-sql-one-http-get-pay-under-a-tenth-of-a-cent-with-x402-267i)
+- [A cgroup is a scope, not a subject: when your alarm names a process but measures its neighbours](https://dev.to/ilya_mozerov_867dbdd91feb/a-cgroup-is-a-scope-not-a-subject-when-your-alarm-names-a-process-but-measures-its-neighbours-2ff)
+- [Claude Code: Anthropic Says Delete Your Prompt Rules. Here&#39;s Where We Moved Them.](https://dev.to/dmitryrechkin/claude-code-anthropic-says-delete-your-prompt-rules-heres-where-we-moved-them-4m4i)
+- [مايسيليوم فاينانس: شبكة سيولة تُبنى تحت سطح سولانا](https://dev.to/ahmedsultan3707/mysylywm-fynns-shbk-sywl-tubn-tht-sth-swln-1b88)
 <!-- BLOG-POST-LIST:END -->
 
