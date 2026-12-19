@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Query live ethereum with plain SQL: one HTTP GET, pay under a tenth of a cent with x402](https://dev.to/llmrt/query-live-ethereum-with-plain-sql-one-http-get-pay-under-a-tenth-of-a-cent-with-x402-267i)
-- [A cgroup is a scope, not a subject: when your alarm names a process but measures its neighbours](https://dev.to/ilya_mozerov_867dbdd91feb/a-cgroup-is-a-scope-not-a-subject-when-your-alarm-names-a-process-but-measures-its-neighbours-2ff)
-- [Claude Code: Anthropic Says Delete Your Prompt Rules. Here&#39;s Where We Moved Them.](https://dev.to/dmitryrechkin/claude-code-anthropic-says-delete-your-prompt-rules-heres-where-we-moved-them-4m4i)
-- [مايسيليوم فاينانس: شبكة سيولة تُبنى تحت سطح سولانا](https://dev.to/ahmedsultan3707/mysylywm-fynns-shbk-sywl-tubn-tht-sth-swln-1b88)
+- [Skills Are Trending on GitHub — But Who Executes the Last Mile?](https://dev.to/fenju_fu/skills-are-trending-on-github-but-who-executes-the-last-mile-1bbg)
+- [Preview S3 files in the browser instead of downloading them](https://dev.to/opndrive/preview-s3-files-in-the-browser-instead-of-downloading-them-3kkg)
+- [Building 1,000 Unique-Solution Skyscraper &amp; Star Battle Puzzles That Load in 0ms](https://dev.to/jeon_pilgoo_e3b2c5df94af8/building-1000-unique-solution-skyscraper-star-battle-puzzles-that-load-in-0ms-1bpg)
+- [Gaming Report Archives: Verifying Decrypted PDF Copies Without Losing Template Control](https://dev.to/nielschristensen4981/gaming-report-archives-verifying-decrypted-pdf-copies-without-losing-template-control-4fom)
 <!-- BLOG-POST-LIST:END -->
 
