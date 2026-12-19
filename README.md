@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [How are you approaching data center security &amp; compliance in KSA?](https://dev.to/tek_afroz_74c31faadf46105/how-are-you-approaching-data-center-security-compliance-in-ksa-382i)
-- [From prompt to iPhone and Android: a practical first test of Lovable native apps](https://dev.to/techfindstodayhq/from-prompt-to-iphone-and-android-a-practical-first-test-of-lovable-native-apps-5d4j)
-- [REST vs. GraphQL — where did the 632 bytes go?](https://dev.to/nickswanson15/rest-vs-graphql-where-did-the-632-bytes-go-3lg1)
-- [A short SPF record can still hit the 10-lookup limit](https://dev.to/cojenapps/a-short-spf-record-can-still-hit-the-10-lookup-limit-3l1)
+- [Stop tailoring your resume around five ATS keywords](https://dev.to/sarah_m/stop-tailoring-your-resume-around-five-ats-keywords-3opk)
+- [Green on Day 1, Green on Day 90: Did the Control Actually Operate?](https://dev.to/harshit3355/green-on-day-1-green-on-day-90-did-the-control-actually-operate-11a7)
+- [Building Memory-Informed Restaurant Campaigns with Hindsight](https://dev.to/susreeja_mk/building-memory-informed-restaurant-campaigns-with-hindsight-8nl)
+- [AI pentest: meet Vicious, who attacks your AI first](https://dev.to/attacksquid/ai-pentest-meet-vicious-who-attacks-your-ai-first-m9o)
 <!-- BLOG-POST-LIST:END -->
 
