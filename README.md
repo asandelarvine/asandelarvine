@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Skills Are Trending on GitHub — But Who Executes the Last Mile?](https://dev.to/fenju_fu/skills-are-trending-on-github-but-who-executes-the-last-mile-1bbg)
-- [Preview S3 files in the browser instead of downloading them](https://dev.to/opndrive/preview-s3-files-in-the-browser-instead-of-downloading-them-3kkg)
-- [Building 1,000 Unique-Solution Skyscraper &amp; Star Battle Puzzles That Load in 0ms](https://dev.to/jeon_pilgoo_e3b2c5df94af8/building-1000-unique-solution-skyscraper-star-battle-puzzles-that-load-in-0ms-1bpg)
-- [Gaming Report Archives: Verifying Decrypted PDF Copies Without Losing Template Control](https://dev.to/nielschristensen4981/gaming-report-archives-verifying-decrypted-pdf-copies-without-losing-template-control-4fom)
+- [How are you approaching data center security &amp; compliance in KSA?](https://dev.to/tek_afroz_74c31faadf46105/how-are-you-approaching-data-center-security-compliance-in-ksa-382i)
+- [From prompt to iPhone and Android: a practical first test of Lovable native apps](https://dev.to/techfindstodayhq/from-prompt-to-iphone-and-android-a-practical-first-test-of-lovable-native-apps-5d4j)
+- [REST vs. GraphQL — where did the 632 bytes go?](https://dev.to/nickswanson15/rest-vs-graphql-where-did-the-632-bytes-go-3lg1)
+- [A short SPF record can still hit the 10-lookup limit](https://dev.to/cojenapps/a-short-spf-record-can-still-hit-the-10-lookup-limit-3l1)
 <!-- BLOG-POST-LIST:END -->
 
