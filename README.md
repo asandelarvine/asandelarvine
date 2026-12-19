@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Pallettizzatore automatico: il giro lento prima del fermo di fine anno](https://dev.to/robotpallettizzatori/pallettizzatore-automatico-il-giro-lento-prima-del-fermo-di-fine-anno-3n6a)
-- [Channel is not identity: separating &quot;how a business reaches people&quot; from &quot;how a person signs in&quot;](https://dev.to/takhir/channel-is-not-identity-separating-how-a-business-reaches-people-from-how-a-person-signs-in-mfp)
-- [Install Node.js on Mac, LTS or any version](https://dev.to/termhint-app/install-nodejs-on-mac-lts-or-any-version-1mhe)
-- [I tested Claude Code&#39;s /code-review --stack on two stacked branches](https://dev.to/dukeonai/i-tested-claude-codes-code-review-stack-on-two-stacked-branches-1dcg)
+- [CVE-2026-24061 ROOTLINE: PoC &amp; Validation Harness](https://dev.to/araizcorp/cve-2026-24061-rootline-poc-validation-harness-5gib)
+- [Does Liger Kernel make LLM fine-tuning faster and use less memory?](https://dev.to/viswaretas_kotra/does-liger-kernel-make-llm-fine-tuning-faster-and-use-less-memory-5dpc)
+- [Boat and sub moving](https://dev.to/sister_mariamonahan_65f5/boat-and-sub-moving-57a5)
+- [One puzzle per date: seeding a daily Christmas-tree board from the calendar, checked by a solver](https://dev.to/cx858888prog/one-puzzle-per-date-seeding-a-daily-christmas-tree-board-from-the-calendar-checked-by-a-solver-2b4a)
 <!-- BLOG-POST-LIST:END -->
 
