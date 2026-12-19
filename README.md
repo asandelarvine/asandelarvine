@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Stop tailoring your resume around five ATS keywords](https://dev.to/sarah_m/stop-tailoring-your-resume-around-five-ats-keywords-3opk)
-- [Green on Day 1, Green on Day 90: Did the Control Actually Operate?](https://dev.to/harshit3355/green-on-day-1-green-on-day-90-did-the-control-actually-operate-11a7)
-- [Building Memory-Informed Restaurant Campaigns with Hindsight](https://dev.to/susreeja_mk/building-memory-informed-restaurant-campaigns-with-hindsight-8nl)
-- [AI pentest: meet Vicious, who attacks your AI first](https://dev.to/attacksquid/ai-pentest-meet-vicious-who-attacks-your-ai-first-m9o)
+- [Pallettizzatore automatico: il giro lento prima del fermo di fine anno](https://dev.to/robotpallettizzatori/pallettizzatore-automatico-il-giro-lento-prima-del-fermo-di-fine-anno-3n6a)
+- [Channel is not identity: separating &quot;how a business reaches people&quot; from &quot;how a person signs in&quot;](https://dev.to/takhir/channel-is-not-identity-separating-how-a-business-reaches-people-from-how-a-person-signs-in-mfp)
+- [Install Node.js on Mac, LTS or any version](https://dev.to/termhint-app/install-nodejs-on-mac-lts-or-any-version-1mhe)
+- [I tested Claude Code&#39;s /code-review --stack on two stacked branches](https://dev.to/dukeonai/i-tested-claude-codes-code-review-stack-on-two-stacked-branches-1dcg)
 <!-- BLOG-POST-LIST:END -->
 
