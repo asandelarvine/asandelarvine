@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [DevOps vs SRE: Which Does Your Team Need?](https://dev.to/kestronai/devops-vs-sre-which-does-your-team-need-5f7b)
-- [My shopping agent picked the wrong store six times. Sentry showed zero issues.](https://dev.to/karolina_g/my-shopping-agent-picked-the-wrong-store-six-times-sentry-showed-zero-issues-53ij)
-- [Handling Telegram MTProto Rate Limits in 2027: Exponential Backoff for FLOOD_WAIT, PEER_FLOOD, and AUTH_KEY_DUPLICATED in Python &amp; Node.js](https://dev.to/tele999558/handling-telegram-mtproto-rate-limits-in-2027-exponential-backoff-for-floodwait-peerflood-and-4nn9)
-- [Before Year-End Stocktaking: Clean Duplicate and Missing Product Codes in Your Marketplace CSV](https://dev.to/after50agents/before-year-end-stocktaking-clean-duplicate-and-missing-product-codes-in-your-marketplace-csv-118e)
+- [Measure transparent PNG margins with Canvas and catch a stray pixel](https://dev.to/rudy_steiner_fe8d01a5c492/measure-transparent-png-margins-with-canvas-and-catch-a-stray-pixel-5bc8)
+- [How Sentry Agent Tracing Caught a 96% Token Leak and 3 Silent Tool Failures in My On-Call SRE Agent](https://dev.to/kentsmallt/how-sentry-agent-tracing-caught-a-96-token-leak-and-3-silent-tool-failures-in-my-on-call-sre-agent-51kp)
+- [I Built a Lease Renewal Comparator Because &quot;Cheaper Rent&quot; Kept Lying to Me](https://dev.to/asghar_ali_3b49d970a8bba8/i-built-a-lease-renewal-comparator-because-cheaper-rent-kept-lying-to-me-4npm)
+- [I built a Windows app that grabs every SVG from a web page &lpar;even the ones JavaScript adds&rpar;](https://dev.to/bhavin-allinonetools/i-built-a-windows-app-that-grabs-every-svg-from-a-web-page-even-the-ones-javascript-adds-397n)
 <!-- BLOG-POST-LIST:END -->
 
