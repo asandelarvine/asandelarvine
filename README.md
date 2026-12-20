@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Measure transparent PNG margins with Canvas and catch a stray pixel](https://dev.to/rudy_steiner_fe8d01a5c492/measure-transparent-png-margins-with-canvas-and-catch-a-stray-pixel-5bc8)
-- [How Sentry Agent Tracing Caught a 96% Token Leak and 3 Silent Tool Failures in My On-Call SRE Agent](https://dev.to/kentsmallt/how-sentry-agent-tracing-caught-a-96-token-leak-and-3-silent-tool-failures-in-my-on-call-sre-agent-51kp)
-- [I Built a Lease Renewal Comparator Because &quot;Cheaper Rent&quot; Kept Lying to Me](https://dev.to/asghar_ali_3b49d970a8bba8/i-built-a-lease-renewal-comparator-because-cheaper-rent-kept-lying-to-me-4npm)
-- [I built a Windows app that grabs every SVG from a web page &lpar;even the ones JavaScript adds&rpar;](https://dev.to/bhavin-allinonetools/i-built-a-windows-app-that-grabs-every-svg-from-a-web-page-even-the-ones-javascript-adds-397n)
+- [Motion Detection vs AI Human and Vehicle Detection: How to Stop False CCTV Alerts](https://dev.to/premcctvbarmer/motion-detection-vs-ai-human-and-vehicle-detection-how-to-stop-false-cctv-alerts-3pee)
+- [I tested SSML in a text-to-speech engine: two pronunciation overrides, one pause, and what the transcript could prove](https://dev.to/ashenvex/i-tested-ssml-in-a-text-to-speech-engine-two-pronunciation-overrides-one-pause-and-what-the-2ffl)
+- [Shopify&#39;s orderUpdate has no billingAddress field: where to keep the corrected details](https://dev.to/ecomstorepro/shopifys-orderupdate-has-no-billingaddress-field-where-to-keep-the-corrected-details-11nm)
+- [We Tested CI Scanning Across Express, Vite, Curl, and 3 OSes. Here Is What Broke &lpar;MYPROJ~1 and yq eval&rpar; Sentinel IR MCP](https://dev.to/jackymencz/we-tested-ci-scanning-across-express-vite-curl-and-3-oses-here-is-what-broke-myproj1-and-yq-53o9)
 <!-- BLOG-POST-LIST:END -->
 
