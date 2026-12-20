@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Motion Detection vs AI Human and Vehicle Detection: How to Stop False CCTV Alerts](https://dev.to/premcctvbarmer/motion-detection-vs-ai-human-and-vehicle-detection-how-to-stop-false-cctv-alerts-3pee)
-- [I tested SSML in a text-to-speech engine: two pronunciation overrides, one pause, and what the transcript could prove](https://dev.to/ashenvex/i-tested-ssml-in-a-text-to-speech-engine-two-pronunciation-overrides-one-pause-and-what-the-2ffl)
-- [Shopify&#39;s orderUpdate has no billingAddress field: where to keep the corrected details](https://dev.to/ecomstorepro/shopifys-orderupdate-has-no-billingaddress-field-where-to-keep-the-corrected-details-11nm)
-- [We Tested CI Scanning Across Express, Vite, Curl, and 3 OSes. Here Is What Broke &lpar;MYPROJ~1 and yq eval&rpar; Sentinel IR MCP](https://dev.to/jackymencz/we-tested-ci-scanning-across-express-vite-curl-and-3-oses-here-is-what-broke-myproj1-and-yq-53o9)
+- [Kokila Font for Developers: The Unicode Devanagari Font Already on Your Windows Machine](https://dev.to/wilxondosm/kokila-font-for-developers-the-unicode-devanagari-font-already-on-your-windows-machine-525c)
+- [How to import a scanned bank statement into Xero &lpar;PDF to CSV with balance checks&rpar;](https://dev.to/quarrydata/how-to-import-a-scanned-bank-statement-into-xero-pdf-csv-with-balance-checks-li7)
+- [What white-label AEO costs an agency per client &lpar;and what to ask before you buy&rpar;](https://dev.to/samaylankesh/what-white-label-aeo-costs-an-agency-per-client-and-what-to-ask-before-you-buy-50nf)
+- [How I Cut Auth Latency in a FastAPI App by Thinking Like a Queue](https://dev.to/vicarioy/how-i-cut-auth-latency-in-a-fastapi-app-by-thinking-like-a-queue-ob2)
 <!-- BLOG-POST-LIST:END -->
 
