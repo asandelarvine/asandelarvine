@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [CVE-2026-24061 ROOTLINE: PoC &amp; Validation Harness](https://dev.to/araizcorp/cve-2026-24061-rootline-poc-validation-harness-5gib)
-- [Does Liger Kernel make LLM fine-tuning faster and use less memory?](https://dev.to/viswaretas_kotra/does-liger-kernel-make-llm-fine-tuning-faster-and-use-less-memory-5dpc)
-- [Boat and sub moving](https://dev.to/sister_mariamonahan_65f5/boat-and-sub-moving-57a5)
-- [One puzzle per date: seeding a daily Christmas-tree board from the calendar, checked by a solver](https://dev.to/cx858888prog/one-puzzle-per-date-seeding-a-daily-christmas-tree-board-from-the-calendar-checked-by-a-solver-2b4a)
+- [DevOps vs SRE: Which Does Your Team Need?](https://dev.to/kestronai/devops-vs-sre-which-does-your-team-need-5f7b)
+- [My shopping agent picked the wrong store six times. Sentry showed zero issues.](https://dev.to/karolina_g/my-shopping-agent-picked-the-wrong-store-six-times-sentry-showed-zero-issues-53ij)
+- [Handling Telegram MTProto Rate Limits in 2027: Exponential Backoff for FLOOD_WAIT, PEER_FLOOD, and AUTH_KEY_DUPLICATED in Python &amp; Node.js](https://dev.to/tele999558/handling-telegram-mtproto-rate-limits-in-2027-exponential-backoff-for-floodwait-peerflood-and-4nn9)
+- [Before Year-End Stocktaking: Clean Duplicate and Missing Product Codes in Your Marketplace CSV](https://dev.to/after50agents/before-year-end-stocktaking-clean-duplicate-and-missing-product-codes-in-your-marketplace-csv-118e)
 <!-- BLOG-POST-LIST:END -->
 
