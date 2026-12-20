@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Kokila Font for Developers: The Unicode Devanagari Font Already on Your Windows Machine](https://dev.to/wilxondosm/kokila-font-for-developers-the-unicode-devanagari-font-already-on-your-windows-machine-525c)
-- [How to import a scanned bank statement into Xero &lpar;PDF to CSV with balance checks&rpar;](https://dev.to/quarrydata/how-to-import-a-scanned-bank-statement-into-xero-pdf-csv-with-balance-checks-li7)
-- [What white-label AEO costs an agency per client &lpar;and what to ask before you buy&rpar;](https://dev.to/samaylankesh/what-white-label-aeo-costs-an-agency-per-client-and-what-to-ask-before-you-buy-50nf)
-- [How I Cut Auth Latency in a FastAPI App by Thinking Like a Queue](https://dev.to/vicarioy/how-i-cut-auth-latency-in-a-fastapi-app-by-thinking-like-a-queue-ob2)
+- [Meet Pip, GPT-6.3 Astra&#39;s Best Friend: What 36 Zero-Memory Design Runs Converged On](https://dev.to/cygaco/meet-pip-gpt-63-astras-best-friend-what-36-zero-memory-design-runs-converged-on-cbn)
+- [How to use the Kling 4.5 API with curl, from first draft to image to video](https://dev.to/mihai_leanzero/how-to-use-the-kling-45-api-with-curl-from-first-draft-to-image-to-video-5fim)
+- [CVE-2026-153047 Incident Triage: Comparing OVN Objects with Ownership Evidence](https://dev.to/alexanderthornbury/cve-2026-153047-incident-triage-comparing-ovn-objects-with-ownership-evidence-olj)
+- [Testing PostgreSQL Migrations with Testcontainers in Spring Boot](https://dev.to/backendautomationlab/testing-postgresql-migrations-with-testcontainers-in-spring-boot-4l4c)
 <!-- BLOG-POST-LIST:END -->
 
