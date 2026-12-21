@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [PHP 8.2 ends on 31 December. First, find out who patches yours](https://dev.to/julesrobineau/php-82-ends-on-31-december-first-find-out-who-patches-yours-3jfd)
-- [SSH and PGP keys: take inventory before you go post-quantum](https://dev.to/julesrobineau/ssh-and-pgp-keys-take-inventory-before-you-go-post-quantum-p6n)
-- [Why Does an AI Talking Photo Look Unnatural? How to Fix Audio Pauses, Framing, and Lighting](https://dev.to/jenniferbrooks/why-does-an-ai-talking-photo-look-unnatural-how-to-fix-audio-pauses-framing-and-lighting-cha)
-- [Your alarm fires where the damage would happen](https://dev.to/plainguides/your-alarm-fires-where-the-damage-would-happen-43nc)
+- [Vexelboard: An Open-Source, Local-First AI Whiteboard with 3D HTML Widgets, Code Pipelines &amp; MCP](https://dev.to/gaurav_tiwari/vexelboard-an-open-source-local-first-ai-whiteboard-with-3d-html-widgets-code-pipelines-mcp-3b0b)
+- [Scanning 14,054 dbt SQL Models/sec in Pure Go + Local CatBoost Cost Prediction &lpar;Zero Warehouse Credentials&rpar;](https://dev.to/redpeaksoftware/scanning-14054-dbt-sql-modelssec-in-pure-go-local-catboost-cost-prediction-zero-warehouse-5h3p)
+- [2FA no Brasil com WhatsApp oficial &lpar;Meta Cloud API&rpar; e fallback automático para SMS](https://dev.to/kallef/2fa-no-brasil-com-whatsapp-oficial-meta-cloud-api-e-fallback-automatico-para-sms-2kpb)
+- [AI API Cost Comparison &lpar;Dec 2026&rpar;: How to Estimate Your Real Bill Before You Build](https://dev.to/lony_opk/ai-api-cost-comparison-dec-2026-how-to-estimate-your-real-bill-before-you-build-465l)
 <!-- BLOG-POST-LIST:END -->
 
