@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [10 Days Until Germany&#39;s Jan 2027 E-Invoice Mandate: Generating Hybrid ZUGFeRD 2.3 PDFs in Pure Node.js &lpar;Zero JVM&rpar;](https://dev.to/s_l_d1e1e748350b92d29c733/10-days-until-germanys-jan-2027-e-invoice-mandate-generating-hybrid-zugferd-23-pdfs-in-pure-1o3f)
-- [A $200,000 California equipment year: the December laser is exactly 40% of the test, and $1 more flips the year](https://dev.to/gjsdly1star/a-200000-california-equipment-year-the-december-laser-is-exactly-40-of-the-test-and-1-more-41d7)
-- [How We Verify Long Grocery Receipt Totals and Line Discounts Against the Original Photo in SwiftUI](https://dev.to/feng_zhang/how-we-verify-long-grocery-receipt-totals-and-line-discounts-against-the-original-photo-in-swiftui-2mdk)
-- [Snapping furniture rectangles to a scaled 2D floor plan with clearance checks in JavaScript](https://dev.to/davidhoot/snapping-furniture-rectangles-to-a-scaled-2d-floor-plan-with-clearance-checks-in-javascript-35l4)
+- [PHP 8.2 ends on 31 December. First, find out who patches yours](https://dev.to/julesrobineau/php-82-ends-on-31-december-first-find-out-who-patches-yours-3jfd)
+- [SSH and PGP keys: take inventory before you go post-quantum](https://dev.to/julesrobineau/ssh-and-pgp-keys-take-inventory-before-you-go-post-quantum-p6n)
+- [Why Does an AI Talking Photo Look Unnatural? How to Fix Audio Pauses, Framing, and Lighting](https://dev.to/jenniferbrooks/why-does-an-ai-talking-photo-look-unnatural-how-to-fix-audio-pauses-framing-and-lighting-cha)
+- [Your alarm fires where the damage would happen](https://dev.to/plainguides/your-alarm-fires-where-the-damage-would-happen-43nc)
 <!-- BLOG-POST-LIST:END -->
 
