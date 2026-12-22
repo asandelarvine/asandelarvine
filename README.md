@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Silent Green: How n8n Workflows Lie to You and What Heartbeat Monitoring Actually Fixes](https://dev.to/mech_app_ai/silent-green-how-n8n-workflows-lie-to-you-and-what-heartbeat-monitoring-actually-fixes-1lc7)
-- [Chicane: How Web Decoys Trap AI-Powered Attackers Before They Reach Real Agent Infrastructure](https://dev.to/mech_app_ai/chicane-how-web-decoys-trap-ai-powered-attackers-before-they-reach-real-agent-infrastructure-2lia)
-- [Don&#39;t trust file.type: check a file&#39;s real magic bytes in the browser &lpar;~35 lines of JS&rpar;](https://dev.to/tidykit/dont-trust-filetype-check-a-files-real-magic-bytes-in-the-browser-35-lines-of-js-4ipd)
-- [I ran 64 live AI answers for 4 local businesses. Brand prompts work; category prompts don&#39;t.](https://dev.to/sahmthebot/i-ran-64-live-ai-answers-for-4-local-businesses-brand-prompts-work-category-prompts-dont-10mm)
+- [How to Stop DDoS Attacks on Your Website: 6-Step Guide](https://dev.to/reverselab_sec/how-to-stop-ddos-attacks-on-your-website-6-step-guide-596b)
+- [Human Approval Gates: How to Let an AI Agent Work Without Losing Control](https://dev.to/faysalus/human-approval-gates-how-to-let-an-ai-agent-work-without-losing-control-4111)
+- [How to Calculate Recipe Cost and Food Cost Percentage in JavaScript &lpar;Units, Yield and VAT&rpar;](https://dev.to/stocktake_online/how-to-calculate-recipe-cost-and-food-cost-percentage-in-javascript-units-yield-and-vat-3pc1)
+- [Slot Dimensions Explained: Overall Length vs Centre-to-Centre, With DXF Coordinates](https://dev.to/socks_892992da3cc1ecd0826/slot-dimensions-explained-overall-length-vs-centre-to-centre-with-dxf-coordinates-3bfp)
 <!-- BLOG-POST-LIST:END -->
 
