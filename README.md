@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Your WordPress login allowlist trusts the one address the attacker wrote](https://dev.to/buildwithabdullah/your-wordpress-login-allowlist-trusts-the-one-address-the-attacker-wrote-266l)
-- [Modeling 2026 US self-employment tax twice &lpar;JavaScript + Python&rpar; and diffing 1,205 results](https://dev.to/eaglefivelab/modeling-2026-us-self-employment-tax-twice-javascript-python-and-diffing-1205-results-5bfe)
-- [How I Turned My Fitness Routine Into a Daily Dev Quest](https://dev.to/itech_accesories_b86af4c5/how-i-turned-my-fitness-routine-into-a-daily-dev-quest-59oa)
-- [2027 Electricity, Solar, Battery &amp; EV Economics Across 85 US, UK, CA &amp; AU Regions &lpar;Open CC0 Dataset + Python Analysis&rpar;](https://dev.to/billbywatt/2027-electricity-solar-battery-ev-economics-across-85-us-uk-ca-au-regions-open-cc0-dataset-5f9i)
+- [Group Grant Is Not Membership: Check the Roster Before a Missing Model](https://dev.to/luciasantos82/group-grant-is-not-membership-check-the-roster-before-a-missing-model-3o5n)
+- [How to Prevent Duplicate Payment Posting in Medical Billing Systems](https://dev.to/revex_square/how-to-prevent-duplicate-payment-posting-in-medical-billing-systems-fhb)
+- [Deploy Express.js to Azure Functions in 2027](https://dev.to/azine/deploy-expressjs-to-azure-functions-in-2027-31p7)
+- [Model Access Review: Direct and Group Paths in One Table](https://dev.to/annafischer310/model-access-review-direct-and-group-paths-in-one-table-53bc)
 <!-- BLOG-POST-LIST:END -->
 
