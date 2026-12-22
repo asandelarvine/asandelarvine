@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [How to Stop DDoS Attacks on Your Website: 6-Step Guide](https://dev.to/reverselab_sec/how-to-stop-ddos-attacks-on-your-website-6-step-guide-596b)
-- [Human Approval Gates: How to Let an AI Agent Work Without Losing Control](https://dev.to/faysalus/human-approval-gates-how-to-let-an-ai-agent-work-without-losing-control-4111)
-- [How to Calculate Recipe Cost and Food Cost Percentage in JavaScript &lpar;Units, Yield and VAT&rpar;](https://dev.to/stocktake_online/how-to-calculate-recipe-cost-and-food-cost-percentage-in-javascript-units-yield-and-vat-3pc1)
-- [Slot Dimensions Explained: Overall Length vs Centre-to-Centre, With DXF Coordinates](https://dev.to/socks_892992da3cc1ecd0826/slot-dimensions-explained-overall-length-vs-centre-to-centre-with-dxf-coordinates-3bfp)
+- [Your WordPress login allowlist trusts the one address the attacker wrote](https://dev.to/buildwithabdullah/your-wordpress-login-allowlist-trusts-the-one-address-the-attacker-wrote-266l)
+- [Modeling 2026 US self-employment tax twice &lpar;JavaScript + Python&rpar; and diffing 1,205 results](https://dev.to/eaglefivelab/modeling-2026-us-self-employment-tax-twice-javascript-python-and-diffing-1205-results-5bfe)
+- [How I Turned My Fitness Routine Into a Daily Dev Quest](https://dev.to/itech_accesories_b86af4c5/how-i-turned-my-fitness-routine-into-a-daily-dev-quest-59oa)
+- [2027 Electricity, Solar, Battery &amp; EV Economics Across 85 US, UK, CA &amp; AU Regions &lpar;Open CC0 Dataset + Python Analysis&rpar;](https://dev.to/billbywatt/2027-electricity-solar-battery-ev-economics-across-85-us-uk-ca-au-regions-open-cc0-dataset-5f9i)
 <!-- BLOG-POST-LIST:END -->
 
