@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Group Grant Is Not Membership: Check the Roster Before a Missing Model](https://dev.to/luciasantos82/group-grant-is-not-membership-check-the-roster-before-a-missing-model-3o5n)
-- [How to Prevent Duplicate Payment Posting in Medical Billing Systems](https://dev.to/revex_square/how-to-prevent-duplicate-payment-posting-in-medical-billing-systems-fhb)
-- [Deploy Express.js to Azure Functions in 2027](https://dev.to/azine/deploy-expressjs-to-azure-functions-in-2027-31p7)
-- [Model Access Review: Direct and Group Paths in One Table](https://dev.to/annafischer310/model-access-review-direct-and-group-paths-in-one-table-53bc)
+- [What Can I Learn From the Coffee Lake GPU?](https://dev.to/rachmatfebrianto/what-can-i-learn-from-the-coffee-lake-gpu-475l)
+- [Snap Thermal Barcodes to 203-DPI Dots, Not to CSS Pixels](https://dev.to/fancy39_9841cbc02f99f729c/snap-thermal-barcodes-to-203-dpi-dots-not-to-css-pixels-2khl)
+- [30 of 61 vendor MCP servers now advertise CIMD. Five switched since November.](https://dev.to/kielltampubolon/30-of-61-vendor-mcp-servers-now-advertise-cimd-five-switched-since-november-2773)
+- [6 community packages I built for developers — Python, Node and Docker](https://dev.to/its2pawan/6-community-packages-i-built-for-developers-python-node-and-docker-1cg4)
 <!-- BLOG-POST-LIST:END -->
 
