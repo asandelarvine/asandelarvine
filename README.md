@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [What Can I Learn From the Coffee Lake GPU?](https://dev.to/rachmatfebrianto/what-can-i-learn-from-the-coffee-lake-gpu-475l)
-- [Snap Thermal Barcodes to 203-DPI Dots, Not to CSS Pixels](https://dev.to/fancy39_9841cbc02f99f729c/snap-thermal-barcodes-to-203-dpi-dots-not-to-css-pixels-2khl)
-- [30 of 61 vendor MCP servers now advertise CIMD. Five switched since November.](https://dev.to/kielltampubolon/30-of-61-vendor-mcp-servers-now-advertise-cimd-five-switched-since-november-2773)
-- [6 community packages I built for developers — Python, Node and Docker](https://dev.to/its2pawan/6-community-packages-i-built-for-developers-python-node-and-docker-1cg4)
+- [Testing a battery gauge in Rust with three samples and a voltage rebound](https://dev.to/bigtiger12688/testing-a-battery-gauge-in-rust-with-three-samples-and-a-voltage-rebound-2h0h)
+- [EPISODE 001 WHAT IS CYBERSECURITY?](https://dev.to/komalbrar023/episode-001-what-is-cybersecurity-50ec)
+- [Stop Treating AI Music Like a One-Shot Prompt](https://dev.to/germey/stop-treating-ai-music-like-a-one-shot-prompt-4je9)
+- [LangBot Reaches #1 on GitHub Trending](https://dev.to/rockchinq/langbot-reaches-1-on-github-trending-4i17)
 <!-- BLOG-POST-LIST:END -->
 
