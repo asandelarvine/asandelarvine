@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Testing a battery gauge in Rust with three samples and a voltage rebound](https://dev.to/bigtiger12688/testing-a-battery-gauge-in-rust-with-three-samples-and-a-voltage-rebound-2h0h)
-- [EPISODE 001 WHAT IS CYBERSECURITY?](https://dev.to/komalbrar023/episode-001-what-is-cybersecurity-50ec)
-- [Stop Treating AI Music Like a One-Shot Prompt](https://dev.to/germey/stop-treating-ai-music-like-a-one-shot-prompt-4je9)
-- [LangBot Reaches #1 on GitHub Trending](https://dev.to/rockchinq/langbot-reaches-1-on-github-trending-4i17)
+- [Glassdoor OSINT for Sales Prospecting: How to Detect Stack Evaluations 60 Days Before Intent Data Catches Up](https://dev.to/zackrag/glassdoor-osint-for-sales-prospecting-how-to-detect-stack-evaluations-60-days-before-intent-data-3pcj)
+- [We Benchmarked 5 Diagram-as-Code Engines Across 12 Engineering Tasks &lpar;Mermaid vs D2 vs Graphviz vs PlantUML vs Archify&rpar;](https://dev.to/tta1i/we-benchmarked-5-diagram-as-code-engines-across-12-engineering-tasks-mermaid-vs-d2-vs-graphviz-vs-g5)
+- [Before You Migrate to Post-Quantum Cryptography, Discover What You Already Have](https://dev.to/mxsgamejps/before-you-migrate-to-post-quantum-cryptography-discover-what-you-already-have-43g0)
+- [Two clicks made two invoices. What a pay button really is.](https://dev.to/mamalubitlal/two-clicks-made-two-invoices-what-a-pay-button-really-is-4gff)
 <!-- BLOG-POST-LIST:END -->
 
