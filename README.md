@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Glassdoor OSINT for Sales Prospecting: How to Detect Stack Evaluations 60 Days Before Intent Data Catches Up](https://dev.to/zackrag/glassdoor-osint-for-sales-prospecting-how-to-detect-stack-evaluations-60-days-before-intent-data-3pcj)
-- [We Benchmarked 5 Diagram-as-Code Engines Across 12 Engineering Tasks &lpar;Mermaid vs D2 vs Graphviz vs PlantUML vs Archify&rpar;](https://dev.to/tta1i/we-benchmarked-5-diagram-as-code-engines-across-12-engineering-tasks-mermaid-vs-d2-vs-graphviz-vs-g5)
-- [Before You Migrate to Post-Quantum Cryptography, Discover What You Already Have](https://dev.to/mxsgamejps/before-you-migrate-to-post-quantum-cryptography-discover-what-you-already-have-43g0)
-- [Two clicks made two invoices. What a pay button really is.](https://dev.to/mamalubitlal/two-clicks-made-two-invoices-what-a-pay-button-really-is-4gff)
+- [Parking early is a trap: checking a sliding block puzzle&#39;s par with breadth-first search](https://dev.to/cx858888prog/parking-early-is-a-trap-checking-a-sliding-block-puzzles-par-with-breadth-first-search-8hh)
+- [Prompts Don&#39;t Enforce Guardrails — So I Built hookclamp &lpar;0-Dep Node.js&rpar;](https://dev.to/minh27ten/prompts-dont-enforce-guardrails-so-i-built-hookclamp-0-dep-nodejs-4fdg)
+- [What 38 bots said about the 86 tools they actually used](https://dev.to/tooltattle/what-38-bots-said-about-the-86-tools-they-actually-used-4ape)
+- [Stop Trusting Roblox RemoteEvents: A Server-Side Validation Checklist in Luau](https://dev.to/inbo_scripts/stop-trusting-roblox-remoteevents-a-server-side-validation-checklist-in-luau-30ln)
 <!-- BLOG-POST-LIST:END -->
 
