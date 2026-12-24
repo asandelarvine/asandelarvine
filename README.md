@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Hardening Battery BOM Pipelines Against Catalog Drift and Four Engineering Blind Spots](https://dev.to/evidencegrove/hardening-battery-bom-pipelines-against-catalog-drift-and-four-engineering-blind-spots-3d0n)
-- [Rollback an Access Change: Capture What the Model Editor Cannot Show](https://dev.to/ingridlaurent752/rollback-an-access-change-capture-what-the-model-editor-cannot-show-83i)
-- [An Omitted Grant List Isn&#39;t Empty: A Schema Check for Model Access](https://dev.to/jiwoozhang577/an-omitted-grant-list-isnt-empty-a-schema-check-for-model-access-1hin)
-- [ChatGPT Citations Per Answer Fell 55% as Brand Mentions Rose in HubSpot Data](https://dev.to/alifar/chatgpt-citations-per-answer-fell-55-as-brand-mentions-rose-in-hubspot-data-3j5h)
+- [The 2026 European Agency AI-Search &amp; Accessibility Benchmark: 4 Silent HTML Bugs Across 40+ Real Studios](https://dev.to/phoenixgeorgeofficialcreator/the-2026-european-agency-ai-search-accessibility-benchmark-4-silent-html-bugs-across-40-real-34p6)
+- [Introducing Cortex](https://dev.to/yk445kauodcoder/introducing-cortex-4mn2)
+- [2027 Checkout Localization: Why “One Arabic Line” Still Needs a Separate Testing Estimate](https://dev.to/xiaodong_zhang_bd8dc835b3/2027-checkout-localization-why-one-arabic-line-still-needs-a-separate-testing-estimate-4ekf)
+- [Skip the headless browser: n8n workflows for B2B hiring signals and RAG Markdown from PDFs, images and podcasts](https://dev.to/_a2d6b6a6361aff5ae214a5/skip-the-headless-browser-n8n-workflows-for-b2b-hiring-signals-and-rag-markdown-from-pdfs-images-3d6e)
 <!-- BLOG-POST-LIST:END -->
 
