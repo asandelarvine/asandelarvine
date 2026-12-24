@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [I wired last30days-skill into our agent memory setup and hit two snags](https://dev.to/samuel_oakley/i-wired-last30days-skill-into-our-agent-memory-setup-and-hit-two-snags-20j5)
-- [Digital-7 and 7-Segment Fonts: From LCD Mock-Up to Real Segment Artwork](https://dev.to/successlcd/digital-7-and-7-segment-fonts-from-lcd-mock-up-to-real-segment-artwork-5a5o)
-- [Billboard Changes Its Streaming Math in January: What It Does to an Album, in Python](https://dev.to/choruswire/billboard-changes-its-streaming-math-in-january-what-it-does-to-an-album-in-python-2k1e)
-- [How to Set Up Keyless GitHub Actions OIDC for AWS and GCP With Immutable Claims](https://dev.to/mango7777/how-to-set-up-keyless-github-actions-oidc-for-aws-and-gcp-with-immutable-claims-25ej)
+- [Obfuscate .NET keyed services safely](https://dev.to/zero_heartbeat_06a3625d7a/obfuscate-net-keyed-services-safely-2d4)
+- [My LLM acceptor approved five versions of my fix. At least three had a clear regression](https://dev.to/cryptopunk_dz2_bd054446a6/my-llm-acceptor-approved-five-versions-of-my-fix-at-least-three-had-a-clear-regression-39di)
+- [Obfuscating a single DLL merged with ILRepack](https://dev.to/zero_heartbeat_06a3625d7a/obfuscating-a-single-dll-merged-with-ilrepack-4eog)
+- [Obfuscate Durable Functions without breaking replay](https://dev.to/zero_heartbeat_06a3625d7a/obfuscate-durable-functions-without-breaking-replay-2lj7)
 <!-- BLOG-POST-LIST:END -->
 
