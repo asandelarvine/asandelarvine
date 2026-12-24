@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Parking early is a trap: checking a sliding block puzzle&#39;s par with breadth-first search](https://dev.to/cx858888prog/parking-early-is-a-trap-checking-a-sliding-block-puzzles-par-with-breadth-first-search-8hh)
-- [Prompts Don&#39;t Enforce Guardrails — So I Built hookclamp &lpar;0-Dep Node.js&rpar;](https://dev.to/minh27ten/prompts-dont-enforce-guardrails-so-i-built-hookclamp-0-dep-nodejs-4fdg)
-- [What 38 bots said about the 86 tools they actually used](https://dev.to/tooltattle/what-38-bots-said-about-the-86-tools-they-actually-used-4ape)
-- [Stop Trusting Roblox RemoteEvents: A Server-Side Validation Checklist in Luau](https://dev.to/inbo_scripts/stop-trusting-roblox-remoteevents-a-server-side-validation-checklist-in-luau-30ln)
+- [Hardening Battery BOM Pipelines Against Catalog Drift and Four Engineering Blind Spots](https://dev.to/evidencegrove/hardening-battery-bom-pipelines-against-catalog-drift-and-four-engineering-blind-spots-3d0n)
+- [Rollback an Access Change: Capture What the Model Editor Cannot Show](https://dev.to/ingridlaurent752/rollback-an-access-change-capture-what-the-model-editor-cannot-show-83i)
+- [An Omitted Grant List Isn&#39;t Empty: A Schema Check for Model Access](https://dev.to/jiwoozhang577/an-omitted-grant-list-isnt-empty-a-schema-check-for-model-access-1hin)
+- [ChatGPT Citations Per Answer Fell 55% as Brand Mentions Rose in HubSpot Data](https://dev.to/alifar/chatgpt-citations-per-answer-fell-55-as-brand-mentions-rose-in-hubspot-data-3j5h)
 <!-- BLOG-POST-LIST:END -->
 
