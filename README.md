@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [The 2026 European Agency AI-Search &amp; Accessibility Benchmark: 4 Silent HTML Bugs Across 40+ Real Studios](https://dev.to/phoenixgeorgeofficialcreator/the-2026-european-agency-ai-search-accessibility-benchmark-4-silent-html-bugs-across-40-real-34p6)
-- [Introducing Cortex](https://dev.to/yk445kauodcoder/introducing-cortex-4mn2)
-- [2027 Checkout Localization: Why “One Arabic Line” Still Needs a Separate Testing Estimate](https://dev.to/xiaodong_zhang_bd8dc835b3/2027-checkout-localization-why-one-arabic-line-still-needs-a-separate-testing-estimate-4ekf)
-- [Skip the headless browser: n8n workflows for B2B hiring signals and RAG Markdown from PDFs, images and podcasts](https://dev.to/_a2d6b6a6361aff5ae214a5/skip-the-headless-browser-n8n-workflows-for-b2b-hiring-signals-and-rag-markdown-from-pdfs-images-3d6e)
+- [I wired last30days-skill into our agent memory setup and hit two snags](https://dev.to/samuel_oakley/i-wired-last30days-skill-into-our-agent-memory-setup-and-hit-two-snags-20j5)
+- [Digital-7 and 7-Segment Fonts: From LCD Mock-Up to Real Segment Artwork](https://dev.to/successlcd/digital-7-and-7-segment-fonts-from-lcd-mock-up-to-real-segment-artwork-5a5o)
+- [Billboard Changes Its Streaming Math in January: What It Does to an Album, in Python](https://dev.to/choruswire/billboard-changes-its-streaming-math-in-january-what-it-does-to-an-album-in-python-2k1e)
+- [How to Set Up Keyless GitHub Actions OIDC for AWS and GCP With Immutable Claims](https://dev.to/mango7777/how-to-set-up-keyless-github-actions-oidc-for-aws-and-gcp-with-immutable-claims-25ej)
 <!-- BLOG-POST-LIST:END -->
 
