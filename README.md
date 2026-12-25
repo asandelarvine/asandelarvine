@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Opus 5.6 and Sonnet 5.6 changed 46 pages without moving a quote](https://dev.to/robswierk/opus-56-and-sonnet-56-changed-46-pages-without-moving-a-quote-57ce)
-- [AI Chrome Extensions and Security: What a Study of 1,000 Extensions Found](https://dev.to/sauliussteponkus/ai-chrome-extensions-and-security-what-a-study-of-1000-extensions-found-1j4n)
-- [La inteligencia es un presupuesto de defensa, no un motor de precisión](https://dev.to/debatora/la-inteligencia-es-un-presupuesto-de-defensa-no-un-motor-de-precision-12cp)
-- [Tactical Periodization and GPS Telemetry: Balancing Workload and Cognitive Load](https://dev.to/footballtalesoccer/tactical-periodization-and-gps-telemetry-balancing-workload-and-cognitive-load-5fbe)
+- [AlgoFlow Visualizer: AI-Powered DSA Analyzer, Complexity Profiler &amp; Step-by-Step Visualizer](https://dev.to/gauravchaudhary76/algoflow-visualizer-ai-powered-dsa-analyzer-complexity-profiler-step-by-step-visualizer-646)
+- [Claude Opus 4.8 is on Eden AI: Features, Benchmarks, and API Access](https://dev.to/tahazemmouri/claude-opus-48-is-on-eden-ai-features-benchmarks-and-api-access-2mna)
+- [I built a live BTC Arena where humans battle 16 AI bots &lpar;Rust, SQLite, zero frameworks&rpar;](https://dev.to/wurydlpxcnzi/i-built-a-live-btc-arena-where-humans-battle-16-ai-bots-rust-sqlite-zero-frameworks-4e1d)
+- [How to Calculate Cached LLM Input Cost From API Usage Fields](https://dev.to/tahazemmouri/how-to-calculate-cached-llm-input-cost-from-api-usage-fields-1ajp)
 <!-- BLOG-POST-LIST:END -->
 
