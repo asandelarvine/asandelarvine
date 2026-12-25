@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Obfuscate .NET keyed services safely](https://dev.to/zero_heartbeat_06a3625d7a/obfuscate-net-keyed-services-safely-2d4)
-- [My LLM acceptor approved five versions of my fix. At least three had a clear regression](https://dev.to/cryptopunk_dz2_bd054446a6/my-llm-acceptor-approved-five-versions-of-my-fix-at-least-three-had-a-clear-regression-39di)
-- [Obfuscating a single DLL merged with ILRepack](https://dev.to/zero_heartbeat_06a3625d7a/obfuscating-a-single-dll-merged-with-ilrepack-4eog)
-- [Obfuscate Durable Functions without breaking replay](https://dev.to/zero_heartbeat_06a3625d7a/obfuscate-durable-functions-without-breaking-replay-2lj7)
+- [Eight holidays in eleven days. Test the dates behind a FortiAnalyzer report in Python](https://dev.to/__44751d0f2e758599c94e/eight-holidays-in-eleven-days-test-the-dates-behind-a-fortianalyzer-report-in-python-1859)
+- [Windows 11 Wakes From Sleep by Itself](https://dev.to/fixstandards/windows-11-wakes-from-sleep-by-itself-319b)
+- [OpenAI and Anthropic Flag Crypto Weaknesses](https://dev.to/fixstandards/openai-and-anthropic-flag-crypto-weaknesses-56gj)
+- [How do you download large Hugging Face models fast on a cloud GPU?](https://dev.to/viswaretas_kotra/how-do-you-download-large-hugging-face-models-fast-on-a-cloud-gpu-4e91)
 <!-- BLOG-POST-LIST:END -->
 
