@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Eight holidays in eleven days. Test the dates behind a FortiAnalyzer report in Python](https://dev.to/__44751d0f2e758599c94e/eight-holidays-in-eleven-days-test-the-dates-behind-a-fortianalyzer-report-in-python-1859)
-- [Windows 11 Wakes From Sleep by Itself](https://dev.to/fixstandards/windows-11-wakes-from-sleep-by-itself-319b)
-- [OpenAI and Anthropic Flag Crypto Weaknesses](https://dev.to/fixstandards/openai-and-anthropic-flag-crypto-weaknesses-56gj)
-- [How do you download large Hugging Face models fast on a cloud GPU?](https://dev.to/viswaretas_kotra/how-do-you-download-large-hugging-face-models-fast-on-a-cloud-gpu-4e91)
+- [Opus 5.6 and Sonnet 5.6 changed 46 pages without moving a quote](https://dev.to/robswierk/opus-56-and-sonnet-56-changed-46-pages-without-moving-a-quote-57ce)
+- [AI Chrome Extensions and Security: What a Study of 1,000 Extensions Found](https://dev.to/sauliussteponkus/ai-chrome-extensions-and-security-what-a-study-of-1000-extensions-found-1j4n)
+- [La inteligencia es un presupuesto de defensa, no un motor de precisión](https://dev.to/debatora/la-inteligencia-es-un-presupuesto-de-defensa-no-un-motor-de-precision-12cp)
+- [Tactical Periodization and GPS Telemetry: Balancing Workload and Cognitive Load](https://dev.to/footballtalesoccer/tactical-periodization-and-gps-telemetry-balancing-workload-and-cognitive-load-5fbe)
 <!-- BLOG-POST-LIST:END -->
 
