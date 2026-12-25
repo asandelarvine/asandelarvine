@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [AlgoFlow Visualizer: AI-Powered DSA Analyzer, Complexity Profiler &amp; Step-by-Step Visualizer](https://dev.to/gauravchaudhary76/algoflow-visualizer-ai-powered-dsa-analyzer-complexity-profiler-step-by-step-visualizer-646)
-- [Claude Opus 4.8 is on Eden AI: Features, Benchmarks, and API Access](https://dev.to/tahazemmouri/claude-opus-48-is-on-eden-ai-features-benchmarks-and-api-access-2mna)
-- [I built a live BTC Arena where humans battle 16 AI bots &lpar;Rust, SQLite, zero frameworks&rpar;](https://dev.to/wurydlpxcnzi/i-built-a-live-btc-arena-where-humans-battle-16-ai-bots-rust-sqlite-zero-frameworks-4e1d)
-- [How to Calculate Cached LLM Input Cost From API Usage Fields](https://dev.to/tahazemmouri/how-to-calculate-cached-llm-input-cost-from-api-usage-fields-1ajp)
+- [Comment donner à Claude Code et Codex une mémoire partagée dans une Note osFoundry](https://dev.to/bbt-fr/comment-donner-a-claude-code-et-codex-une-memoire-partagee-dans-une-note-osfoundry-170i)
+- [Ling-3.3-flash Is Open Source: 560B Multimodal MoE, 25B Active and MIT Weights, but Self Hosting Is Not for a Single GPU](https://dev.to/paullovelace/ling-33-flash-is-open-source-560b-multimodal-moe-25b-active-and-mit-weights-but-self-hosting-is-3ka0)
+- [The Update Channel Is the Attack Surface: Inside Two Linux Supply-Chain Backdoors](https://dev.to/yanoai/the-update-channel-is-the-attack-surface-inside-two-linux-supply-chain-backdoors-4p70)
+- [Build an Angular analytics dashboard in minutes with NexiumUI](https://dev.to/nexium-ui/build-an-angular-analytics-dashboard-in-minutes-with-nexiumui-1g5h)
 <!-- BLOG-POST-LIST:END -->
 
