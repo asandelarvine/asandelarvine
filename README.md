@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Comment donner à Claude Code et Codex une mémoire partagée dans une Note osFoundry](https://dev.to/bbt-fr/comment-donner-a-claude-code-et-codex-une-memoire-partagee-dans-une-note-osfoundry-170i)
-- [Ling-3.3-flash Is Open Source: 560B Multimodal MoE, 25B Active and MIT Weights, but Self Hosting Is Not for a Single GPU](https://dev.to/paullovelace/ling-33-flash-is-open-source-560b-multimodal-moe-25b-active-and-mit-weights-but-self-hosting-is-3ka0)
-- [The Update Channel Is the Attack Surface: Inside Two Linux Supply-Chain Backdoors](https://dev.to/yanoai/the-update-channel-is-the-attack-surface-inside-two-linux-supply-chain-backdoors-4p70)
-- [Build an Angular analytics dashboard in minutes with NexiumUI](https://dev.to/nexium-ui/build-an-angular-analytics-dashboard-in-minutes-with-nexiumui-1g5h)
+- [Five official public-data APIs, one consistent JSON shape: EU tenders, SEC filings, NPI providers, FDA recalls and NDC drugs](https://dev.to/repin/five-official-public-data-apis-one-consistent-json-shape-eu-tenders-sec-filings-npi-providers-1oe3)
+- [Your Agent Passed Every Eval. Production Still Broke It — 4 Checks Evals Don&#39;t Cover](https://dev.to/kaviliprog/your-agent-passed-every-eval-production-still-broke-it-4-checks-evals-dont-cover-4o7j)
+- [Benchmark Your Coding Agent on Your Own Repository, Not a Leaderboard](https://dev.to/backendautomationlab/benchmark-your-coding-agent-on-your-own-repository-not-a-leaderboard-256m)
+- [The same backtest, reloaded 48 times, gave 48 different results](https://dev.to/sidechair/the-same-backtest-reloaded-48-times-gave-48-different-results-4lo2)
 <!-- BLOG-POST-LIST:END -->
 
