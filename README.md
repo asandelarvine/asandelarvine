@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Five official public-data APIs, one consistent JSON shape: EU tenders, SEC filings, NPI providers, FDA recalls and NDC drugs](https://dev.to/repin/five-official-public-data-apis-one-consistent-json-shape-eu-tenders-sec-filings-npi-providers-1oe3)
-- [Your Agent Passed Every Eval. Production Still Broke It — 4 Checks Evals Don&#39;t Cover](https://dev.to/kaviliprog/your-agent-passed-every-eval-production-still-broke-it-4-checks-evals-dont-cover-4o7j)
-- [Benchmark Your Coding Agent on Your Own Repository, Not a Leaderboard](https://dev.to/backendautomationlab/benchmark-your-coding-agent-on-your-own-repository-not-a-leaderboard-256m)
-- [The same backtest, reloaded 48 times, gave 48 different results](https://dev.to/sidechair/the-same-backtest-reloaded-48-times-gave-48-different-results-4lo2)
+- [The Tax Authority Is Not at the Counter: E-Invoicing for Shops That Lose the Internet](https://dev.to/quikpair/the-tax-authority-is-not-at-the-counter-e-invoicing-for-shops-that-lose-the-internet-3256)
+- [SaaS directory list &lpar;2026&rpar;: where to submit your SaaS for traffic, buyers and backlinks](https://dev.to/tombakerbuilds/saas-directory-list-2026-where-to-submit-your-saas-for-traffic-buyers-and-backlinks-1e1l)
+- [Cài Bing Webmaster Tools cho site Việt: việc nào đáng làm trước, việc nào bỏ qua được](https://dev.to/manhdigital68/cai-bing-webmaster-tools-cho-site-viet-viec-nao-dang-lam-truoc-viec-nao-bo-qua-duoc-5f57)
+- [Avatar Lip-Sync vs. Pay-as-You-Go Subtitles and Dubbing: Choosing a Video Localization Stack in 2026](https://dev.to/fastlog/avatar-lip-sync-vs-pay-as-you-go-subtitles-and-dubbing-choosing-a-video-localization-stack-in-2026-2a5g)
 <!-- BLOG-POST-LIST:END -->
 
