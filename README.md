@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [AI Provider Account Suspended: What to Do First](https://dev.to/ikramulmustafa/ai-provider-account-suspended-what-to-do-first-2m6o)
-- [O veredito é a parte que todos evitam](https://dev.to/debatora/o-veredito-e-a-parte-que-todos-evitam-2nb)
-- [Wiring an MCP Server for Remote Machine Control in Claude Desktop and Cursor](https://dev.to/tenvoaicom/wiring-an-mcp-server-for-remote-machine-control-in-claude-desktop-and-cursor-1jpg)
-- [Intel Moon Lake Shrinks Compute Die by 19% to Target 6W Fanless Laptops](https://dev.to/mango7777/intel-moon-lake-shrinks-compute-die-by-19-to-target-6w-fanless-laptops-362h)
+- [Why Naive LLM Integration in FastAPI Fails under Load &lpar;And How to Fix It&rpar;](https://dev.to/techjunky94/why-naive-llm-integration-in-fastapi-fails-under-load-and-how-to-fix-it-26f5)
+- [Stop MDC keys from overwriting your ECS log fields in Log4j](https://dev.to/ramanathan/stop-mdc-keys-from-overwriting-your-ecs-log-fields-in-log4j-2009)
+- [Claude Code 5시간 한도, 몇 시간이나 더 쓸 수 있을까? osFoundry 사용률 두 번 읽고 계산하기](https://dev.to/bbt-ko/claude-code-5sigan-hando-myeoc-siganina-deo-sseul-su-isseulgga-osfoundry-sayongryul-du-beon-ilggo-gyesanhagi-3kf4)
+- [I Turned My Old AI Agent Starter Kit into a Security-Hardened, Multi-Provider Studio &lpar;v1.4.0&rpar;](https://dev.to/santoshgautam/i-turned-my-old-ai-agent-starter-kit-into-a-security-hardened-multi-provider-studio-v140-445l)
 <!-- BLOG-POST-LIST:END -->
 
