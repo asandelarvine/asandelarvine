@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Why Naive LLM Integration in FastAPI Fails under Load &lpar;And How to Fix It&rpar;](https://dev.to/techjunky94/why-naive-llm-integration-in-fastapi-fails-under-load-and-how-to-fix-it-26f5)
-- [Stop MDC keys from overwriting your ECS log fields in Log4j](https://dev.to/ramanathan/stop-mdc-keys-from-overwriting-your-ecs-log-fields-in-log4j-2009)
-- [Claude Code 5시간 한도, 몇 시간이나 더 쓸 수 있을까? osFoundry 사용률 두 번 읽고 계산하기](https://dev.to/bbt-ko/claude-code-5sigan-hando-myeoc-siganina-deo-sseul-su-isseulgga-osfoundry-sayongryul-du-beon-ilggo-gyesanhagi-3kf4)
-- [I Turned My Old AI Agent Starter Kit into a Security-Hardened, Multi-Provider Studio &lpar;v1.4.0&rpar;](https://dev.to/santoshgautam/i-turned-my-old-ai-agent-starter-kit-into-a-security-hardened-multi-provider-studio-v140-445l)
+- [dots.ocr&#39;s Gradio script panel turned a demo sandbox into unauthenticated Python execution](https://dev.to/nathanieldunderwood/dotsocrs-gradio-script-panel-turned-a-demo-sandbox-into-unauthenticated-python-execution-3edb)
+- [Odoo custom module tutorial: models, views, access rights](https://dev.to/duong_vu_849ad2e23c665cff/odoo-custom-module-tutorial-models-views-access-rights-473p)
+- [Getting Started with Claude Code Plugins: How Plugins Extend Claude Code, Explained from the Official Docs](https://dev.to/ai_lab_0358/getting-started-with-claude-code-plugins-how-plugins-extend-claude-code-explained-from-the-2cie)
+- [早上 6 點先傳一則訊息，Claude Code 真的能多用幾小時嗎？該看 osFoundry 的哪個數字？](https://dev.to/bbt-zh/zao-shang-6-dian-xian-chuan-ze-xun-xi-claude-code-zhen-de-neng-duo-yong-ji-xiao-shi-ma-gai-kan-osfoundry-de-na-ge-shu-zi--4n0o)
 <!-- BLOG-POST-LIST:END -->
 
