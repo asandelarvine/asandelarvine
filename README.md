@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Pretend to Be Asleep: shut your real eyes before mum opens the door](https://dev.to/dannwaneri/pretend-to-be-asleep-shut-your-real-eyes-before-mum-opens-the-door-2k9c)
-- [CodeRabbit vs SonarQube vs Lenscheck: three different answers to \&quot;is this PR safe?\&quot;](https://dev.to/ankushsinghgandhi/coderabbit-vs-sonarqube-vs-lenscheck-three-different-answers-to-is-this-pr-safe-3079)
-- [If Your AI Agent Can Act, It Must Leave a Trail: A Tool-Call Log Schema You Can Steal](https://dev.to/thinqtank/if-your-ai-agent-can-act-it-must-leave-a-trail-a-tool-call-log-schema-you-can-steal-3g8m)
-- [Yes, December Has 32 Days. No, JavaScript Isn&#39;t Broken](https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0)
+- [The most important gesture in hand controls is doing nothing](https://dev.to/markjeff/the-most-important-gesture-in-hand-controls-is-doing-nothing-c1)
+- [Agentic AI Design Patterns with Java &amp; Spring AI — Part 1: The Router Pattern](https://dev.to/luke_rajanmathew_9a0d024/agentic-ai-design-patterns-with-java-spring-ai-part-1-the-router-pattern-3l8i)
+- [Spark Performance in 2027: How to Explain Shuffles, Partitions and Skew](https://dev.to/sprinted_academy/spark-performance-in-2027-how-to-explain-shuffles-partitions-and-skew-2c83)
+- [JavaScript String Length Is Wrong for Emoji: Count Graphemes With Intl.Segmenter, UTF-8 Bytes With TextEncoder](https://dev.to/gingertool/javascript-string-length-is-wrong-for-emoji-count-graphemes-with-intlsegmenter-utf-8-bytes-with-4g2o)
 <!-- BLOG-POST-LIST:END -->
 
