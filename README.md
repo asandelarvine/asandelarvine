@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [dots.ocr&#39;s Gradio script panel turned a demo sandbox into unauthenticated Python execution](https://dev.to/nathanieldunderwood/dotsocrs-gradio-script-panel-turned-a-demo-sandbox-into-unauthenticated-python-execution-3edb)
-- [Odoo custom module tutorial: models, views, access rights](https://dev.to/duong_vu_849ad2e23c665cff/odoo-custom-module-tutorial-models-views-access-rights-473p)
-- [Getting Started with Claude Code Plugins: How Plugins Extend Claude Code, Explained from the Official Docs](https://dev.to/ai_lab_0358/getting-started-with-claude-code-plugins-how-plugins-extend-claude-code-explained-from-the-2cie)
-- [早上 6 點先傳一則訊息，Claude Code 真的能多用幾小時嗎？該看 osFoundry 的哪個數字？](https://dev.to/bbt-zh/zao-shang-6-dian-xian-chuan-ze-xun-xi-claude-code-zhen-de-neng-duo-yong-ji-xiao-shi-ma-gai-kan-osfoundry-de-na-ge-shu-zi--4n0o)
+- [What I learned shipping 7 zero-server micro-SaaS apps on Cloudflare Pages + Functions](https://dev.to/crawlslim_dev/what-i-learned-shipping-7-zero-server-micro-saas-apps-on-cloudflare-pages-functions-d65)
+- [Recraft vs Ideogram for Developers: SVG Vectors vs Text-Perfect Posters &lpar;2026&rpar;](https://dev.to/artificial_intelligencef/recraft-vs-ideogram-for-developers-svg-vectors-vs-text-perfect-posters-2026-2fbl)
+- [11 motori STL binari in TypeScript nel browser per la stampa 3D &lpar;litofanie, taglio piano e svuotamento&rpar;](https://dev.to/almighty3d/11-motori-stl-binari-in-typescript-nel-browser-per-la-stampa-3d-litofanie-taglio-piano-e-kkj)
+- [Two things I got wrong when I made GitHub history play as a video](https://dev.to/shtefcs/two-things-i-got-wrong-when-i-made-github-history-play-as-a-video-24n4)
 <!-- BLOG-POST-LIST:END -->
 
