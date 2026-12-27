@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [The most important gesture in hand controls is doing nothing](https://dev.to/markjeff/the-most-important-gesture-in-hand-controls-is-doing-nothing-c1)
-- [Agentic AI Design Patterns with Java &amp; Spring AI — Part 1: The Router Pattern](https://dev.to/luke_rajanmathew_9a0d024/agentic-ai-design-patterns-with-java-spring-ai-part-1-the-router-pattern-3l8i)
-- [Spark Performance in 2027: How to Explain Shuffles, Partitions and Skew](https://dev.to/sprinted_academy/spark-performance-in-2027-how-to-explain-shuffles-partitions-and-skew-2c83)
-- [JavaScript String Length Is Wrong for Emoji: Count Graphemes With Intl.Segmenter, UTF-8 Bytes With TextEncoder](https://dev.to/gingertool/javascript-string-length-is-wrong-for-emoji-count-graphemes-with-intlsegmenter-utf-8-bytes-with-4g2o)
+- [I built RepoReady to make open-source repositories easier to contribute to](https://dev.to/m1chu30/i-built-repoready-to-make-open-source-repositories-easier-to-contribute-to-g48)
+- [Timing vs shape: separating beat error from joint-angle error in a dance comparison](https://dev.to/mirrostep/timing-vs-shape-separating-beat-error-from-joint-angle-error-in-a-dance-comparison-2ja9)
+- [What View Source and Rendered DOM Reveal in Technical SEO Audits](https://dev.to/erfanhita/what-view-source-and-rendered-dom-reveal-in-technical-seo-audits-na3)
+- [My flood-report agent burned 16x the input tokens re-reading duplicates — Sentry&#39;s trace tree showed me why](https://dev.to/sakisan/my-flood-report-agent-burned-16x-the-input-tokens-re-reading-duplicates-sentrys-trace-tree-m8h)
 <!-- BLOG-POST-LIST:END -->
 
