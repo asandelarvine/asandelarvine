@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [What I learned shipping 7 zero-server micro-SaaS apps on Cloudflare Pages + Functions](https://dev.to/crawlslim_dev/what-i-learned-shipping-7-zero-server-micro-saas-apps-on-cloudflare-pages-functions-d65)
-- [Recraft vs Ideogram for Developers: SVG Vectors vs Text-Perfect Posters &lpar;2026&rpar;](https://dev.to/artificial_intelligencef/recraft-vs-ideogram-for-developers-svg-vectors-vs-text-perfect-posters-2026-2fbl)
-- [11 motori STL binari in TypeScript nel browser per la stampa 3D &lpar;litofanie, taglio piano e svuotamento&rpar;](https://dev.to/almighty3d/11-motori-stl-binari-in-typescript-nel-browser-per-la-stampa-3d-litofanie-taglio-piano-e-kkj)
-- [Two things I got wrong when I made GitHub history play as a video](https://dev.to/shtefcs/two-things-i-got-wrong-when-i-made-github-history-play-as-a-video-24n4)
+- [Pretend to Be Asleep: shut your real eyes before mum opens the door](https://dev.to/dannwaneri/pretend-to-be-asleep-shut-your-real-eyes-before-mum-opens-the-door-2k9c)
+- [CodeRabbit vs SonarQube vs Lenscheck: three different answers to \&quot;is this PR safe?\&quot;](https://dev.to/ankushsinghgandhi/coderabbit-vs-sonarqube-vs-lenscheck-three-different-answers-to-is-this-pr-safe-3079)
+- [If Your AI Agent Can Act, It Must Leave a Trail: A Tool-Call Log Schema You Can Steal](https://dev.to/thinqtank/if-your-ai-agent-can-act-it-must-leave-a-trail-a-tool-call-log-schema-you-can-steal-3g8m)
+- [Yes, December Has 32 Days. No, JavaScript Isn&#39;t Broken](https://dev.to/sylwia-lask/yes-december-has-32-days-no-javascript-isnt-broken-2bn0)
 <!-- BLOG-POST-LIST:END -->
 
