@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Fifteen minutes of work, three days of waiting: find where an approval loses its time](https://dev.to/tarleaks/fifteen-minutes-of-work-three-days-of-waiting-find-where-an-approval-loses-its-time-25lp)
-- [React 404 on refresh with Docker and nginx: the config](https://dev.to/deepboda/react-404-on-refresh-with-docker-and-nginx-the-config-4bdj)
-- [How to Write API Error Messages Developers Can Use](https://dev.to/chirag191094/how-to-write-api-error-messages-developers-can-use-2004)
-- [Engineering an ESIC-Compliant Payroll Engine in TypeScript: Lock-In Logic, Rounding &amp; Form 6 Validation](https://dev.to/acconova/engineering-an-esic-compliant-payroll-engine-in-typescript-lock-in-logic-rounding-form-6-23b7)
+- [Guys what software can you recommend for me build for daily use?](https://dev.to/daniel_paul_e531171c80b81/guys-what-software-can-you-recommend-for-me-build-for-daily-use-1n04)
+- [NitroUI vs Expo Exact: cosa cambia davvero per chi sviluppa con React](https://dev.to/frontendfacile/nitroui-vs-expo-exact-cosa-cambia-davvero-per-chi-sviluppa-con-react-a0c)
+- [Why I’m Rethinking Motion Design on My Portfolio Website](https://dev.to/insaninsights/why-im-rethinking-motion-design-on-my-portfolio-website-4n03)
+- [how to create query](https://dev.to/loutcamhyiwg/how-to-create-query-5d7c)
 <!-- BLOG-POST-LIST:END -->
 
