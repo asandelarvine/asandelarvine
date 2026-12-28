@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [I built RepoReady to make open-source repositories easier to contribute to](https://dev.to/m1chu30/i-built-repoready-to-make-open-source-repositories-easier-to-contribute-to-g48)
-- [Timing vs shape: separating beat error from joint-angle error in a dance comparison](https://dev.to/mirrostep/timing-vs-shape-separating-beat-error-from-joint-angle-error-in-a-dance-comparison-2ja9)
-- [What View Source and Rendered DOM Reveal in Technical SEO Audits](https://dev.to/erfanhita/what-view-source-and-rendered-dom-reveal-in-technical-seo-audits-na3)
-- [My flood-report agent burned 16x the input tokens re-reading duplicates — Sentry&#39;s trace tree showed me why](https://dev.to/sakisan/my-flood-report-agent-burned-16x-the-input-tokens-re-reading-duplicates-sentrys-trace-tree-m8h)
+- [Fifteen minutes of work, three days of waiting: find where an approval loses its time](https://dev.to/tarleaks/fifteen-minutes-of-work-three-days-of-waiting-find-where-an-approval-loses-its-time-25lp)
+- [React 404 on refresh with Docker and nginx: the config](https://dev.to/deepboda/react-404-on-refresh-with-docker-and-nginx-the-config-4bdj)
+- [How to Write API Error Messages Developers Can Use](https://dev.to/chirag191094/how-to-write-api-error-messages-developers-can-use-2004)
+- [Engineering an ESIC-Compliant Payroll Engine in TypeScript: Lock-In Logic, Rounding &amp; Form 6 Validation](https://dev.to/acconova/engineering-an-esic-compliant-payroll-engine-in-typescript-lock-in-logic-rounding-form-6-23b7)
 <!-- BLOG-POST-LIST:END -->
 
