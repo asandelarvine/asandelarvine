@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Guys what software can you recommend for me build for daily use?](https://dev.to/daniel_paul_e531171c80b81/guys-what-software-can-you-recommend-for-me-build-for-daily-use-1n04)
-- [NitroUI vs Expo Exact: cosa cambia davvero per chi sviluppa con React](https://dev.to/frontendfacile/nitroui-vs-expo-exact-cosa-cambia-davvero-per-chi-sviluppa-con-react-a0c)
-- [Why I’m Rethinking Motion Design on My Portfolio Website](https://dev.to/insaninsights/why-im-rethinking-motion-design-on-my-portfolio-website-4n03)
-- [how to create query](https://dev.to/loutcamhyiwg/how-to-create-query-5d7c)
+- [175 Vibe Kanban ZoomEye Matches and the Visibility Limits of a Developer Desktop Service](https://dev.to/sorrelthorncroft/175-vibe-kanban-zoomeye-matches-and-the-visibility-limits-of-a-developer-desktop-service-4do1)
+- [Inspect Metered Account Usage for Tenant Object Storage — Ownership Outcomes Explained in 4 Checks](https://dev.to/silhouette72591483/inspect-metered-account-usage-for-tenant-object-storage-ownership-outcomes-explained-in-4-checks-hjp)
+- [Top 10 Claude Code Hooks for AI-Assisted Terraform and OpenTofu Development](https://dev.to/aws-builders/top-10-claude-code-hooks-for-ai-assisted-terraform-and-opentofu-development-2k6n)
+- [How I moved a Next.js news site to GitHub Pages and cut server cost to zero](https://dev.to/rninej/how-i-moved-a-nextjs-news-site-to-github-pages-and-cut-server-cost-to-zero-21p2)
 <!-- BLOG-POST-LIST:END -->
 
