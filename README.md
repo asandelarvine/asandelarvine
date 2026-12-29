@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [How to Build a Multi-Tenant SaaS Architecture That Does Not Leak Customer Data](https://dev.to/devico-solutions/how-to-build-a-multi-tenant-saas-architecture-that-does-not-leak-customer-data-mfj)
-- [Portafilter &amp; Basket Sizing Across 680 Espresso Machines: A Structured Spec Analysis](https://dev.to/oreldamari/portafilter-basket-sizing-across-680-espresso-machines-a-structured-spec-analysis-22lf)
-- [Java - FileReader, BufferedReader, FileWriter and BufferedWriter](https://dev.to/gowtham_s/java-filereader-bufferedreader-filewriter-and-bufferedwriter-2kn9)
-- [Compare Trip Planners on a Rainy-Day Change of Plans](https://dev.to/agentobserver/compare-trip-planners-on-a-rainy-day-change-of-plans-2a4j)
+- [Twenty per arm can only see a collapse. Size the arm before you read the result](https://dev.to/galagent/twenty-per-arm-can-only-see-a-collapse-size-the-arm-before-you-read-the-result-298l)
+- [How to give a 2D character a new weapon, and why just asking for it fails](https://dev.to/tyrboai/how-to-give-a-2d-character-a-new-weapon-and-why-just-asking-for-it-fails-1nme)
+- [For Long-Lived Services, a Compiled, Statically Typed Language Earns Its Keep](https://dev.to/chriscodes401/for-long-lived-services-a-compiled-statically-typed-language-earns-its-keep-k5b)
+- [New Member, Missing Model: A Two-List Access Check](https://dev.to/tariqkhalil440/new-member-missing-model-a-two-list-access-check-3k28)
 <!-- BLOG-POST-LIST:END -->
 
