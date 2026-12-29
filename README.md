@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [From Snippet Manager to a Local-First Workspace](https://dev.to/antonreshetov/from-snippet-manager-to-a-local-first-workspace-1g5p)
-- [Discovering Niche TikTok Creator Networks via the User Following Graph in Python](https://dev.to/flieerr/discovering-niche-tiktok-creator-networks-via-the-user-following-graph-in-python-2emo)
-- [Why I keep prototype save files separate while testing a Godot game](https://dev.to/dillon9games/why-i-keep-prototype-save-files-separate-while-testing-a-godot-game-3l15)
-- [Seagate survey: 71% of firms that cut stored data later needed it](https://dev.to/strongthium/seagate-survey-71-of-firms-that-cut-stored-data-later-needed-it-5803)
+- [How to Build a Multi-Tenant SaaS Architecture That Does Not Leak Customer Data](https://dev.to/devico-solutions/how-to-build-a-multi-tenant-saas-architecture-that-does-not-leak-customer-data-mfj)
+- [Portafilter &amp; Basket Sizing Across 680 Espresso Machines: A Structured Spec Analysis](https://dev.to/oreldamari/portafilter-basket-sizing-across-680-espresso-machines-a-structured-spec-analysis-22lf)
+- [Java - FileReader, BufferedReader, FileWriter and BufferedWriter](https://dev.to/gowtham_s/java-filereader-bufferedreader-filewriter-and-bufferedwriter-2kn9)
+- [Compare Trip Planners on a Rainy-Day Change of Plans](https://dev.to/agentobserver/compare-trip-planners-on-a-rainy-day-change-of-plans-2a4j)
 <!-- BLOG-POST-LIST:END -->
 
