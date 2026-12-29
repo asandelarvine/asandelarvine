@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [175 Vibe Kanban ZoomEye Matches and the Visibility Limits of a Developer Desktop Service](https://dev.to/sorrelthorncroft/175-vibe-kanban-zoomeye-matches-and-the-visibility-limits-of-a-developer-desktop-service-4do1)
-- [Inspect Metered Account Usage for Tenant Object Storage — Ownership Outcomes Explained in 4 Checks](https://dev.to/silhouette72591483/inspect-metered-account-usage-for-tenant-object-storage-ownership-outcomes-explained-in-4-checks-hjp)
-- [Top 10 Claude Code Hooks for AI-Assisted Terraform and OpenTofu Development](https://dev.to/aws-builders/top-10-claude-code-hooks-for-ai-assisted-terraform-and-opentofu-development-2k6n)
-- [How I moved a Next.js news site to GitHub Pages and cut server cost to zero](https://dev.to/rninej/how-i-moved-a-nextjs-news-site-to-github-pages-and-cut-server-cost-to-zero-21p2)
+- [From Snippet Manager to a Local-First Workspace](https://dev.to/antonreshetov/from-snippet-manager-to-a-local-first-workspace-1g5p)
+- [Discovering Niche TikTok Creator Networks via the User Following Graph in Python](https://dev.to/flieerr/discovering-niche-tiktok-creator-networks-via-the-user-following-graph-in-python-2emo)
+- [Why I keep prototype save files separate while testing a Godot game](https://dev.to/dillon9games/why-i-keep-prototype-save-files-separate-while-testing-a-godot-game-3l15)
+- [Seagate survey: 71% of firms that cut stored data later needed it](https://dev.to/strongthium/seagate-survey-71-of-firms-that-cut-stored-data-later-needed-it-5803)
 <!-- BLOG-POST-LIST:END -->
 
