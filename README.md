@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Fading Test Tones In and Out: Removing the Click in the Web Audio API](https://dev.to/fix_myspeaker_ae36cdb0fa/fading-test-tones-in-and-out-removing-the-click-in-the-web-audio-api-3nog)
-- [I Turned My AI Privacy Project Into a Published AI Agent Skill](https://dev.to/riddhi_patel_9037515e365a/i-turned-my-ai-privacy-project-into-a-published-ai-agent-skill-4ef7)
-- [I logged 511 same-pair swap quotes from wallets vs an aggregator — here&#39;s where each wins](https://dev.to/swapmesh/i-logged-511-same-pair-swap-quotes-from-wallets-vs-an-aggregator-heres-where-each-wins-366d)
-- [Document Control Must Prove Which SOP Was Current—not Just Store It](https://dev.to/jwithfield_qa/document-control-must-prove-which-sop-was-current-not-just-store-it-4agj)
+- [Write a reproducible CRM bug report with fictional data](https://dev.to/dreamsalesjobs/write-a-reproducible-crm-bug-report-with-fictional-data-4p3p)
+- [I Built FailMatrix to Make GitHub Actions Failures Easier to Debug](https://dev.to/mohit25tech/i-built-failmatrix-to-make-github-actions-failures-easier-to-debug-nb)
+- [Top Brand Protection and Typosquatting Monitoring Tools &lpar;2027&rpar;](https://dev.to/qasimleoo/top-brand-protection-and-typosquatting-monitoring-tools-2027-8fd)
+- [PyPI reelpull@0.1.0: a yt-dlp downloader CLI that runs a wallet stealer on import](https://dev.to/libsentra/pypi-reelpull010-a-yt-dlp-downloader-cli-that-runs-a-wallet-stealer-on-import-1oj2)
 <!-- BLOG-POST-LIST:END -->
 
