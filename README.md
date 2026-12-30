@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Write a reproducible CRM bug report with fictional data](https://dev.to/dreamsalesjobs/write-a-reproducible-crm-bug-report-with-fictional-data-4p3p)
-- [I Built FailMatrix to Make GitHub Actions Failures Easier to Debug](https://dev.to/mohit25tech/i-built-failmatrix-to-make-github-actions-failures-easier-to-debug-nb)
-- [Top Brand Protection and Typosquatting Monitoring Tools &lpar;2027&rpar;](https://dev.to/qasimleoo/top-brand-protection-and-typosquatting-monitoring-tools-2027-8fd)
-- [PyPI reelpull@0.1.0: a yt-dlp downloader CLI that runs a wallet stealer on import](https://dev.to/libsentra/pypi-reelpull010-a-yt-dlp-downloader-cli-that-runs-a-wallet-stealer-on-import-1oj2)
+- [Por que o ç e o ã quebram geradores de letras bonitas &lpar;e como corrigir em JavaScript&rpar;](https://dev.to/mathsolveer/por-que-o-c-e-o-a-quebram-geradores-de-letras-bonitas-e-como-corrigir-em-javascript-28lc)
+- [Why 256 Places in Zagreb Ended Up Under One Map Pin](https://dev.to/matija_2/why-256-places-in-zagreb-ended-up-under-one-map-pin-43lo)
+- [The $0 Archive: 114 Entries, 0 Followers, and the Rules My Losses Bought](https://dev.to/adhais23/the-0-archive-114-entries-0-followers-and-the-rules-my-losses-bought-2m97)
+- [Cluster Google Maps markers in Flutter by changing one word](https://dev.to/bilal_rabbi_a7f32e06b31df/cluster-google-maps-markers-in-flutter-by-changing-one-word-1f0h)
 <!-- BLOG-POST-LIST:END -->
 
