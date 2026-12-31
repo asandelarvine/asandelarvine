@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [The Hidden Multiplier in Automation Billing &lpar;and When Self-Hosting Isn&#39;t Worth It&rpar;](https://dev.to/lion888/the-hidden-multiplier-in-automation-billing-and-when-self-hosting-isnt-worth-it-3ej2)
-- [타코 일섬 &lpar;タコ一閃&rpar; 무료 3D 문어 베기 브라우저 게임 공략: 4가지 빈틈과 1% 황금 문어](https://dev.to/conflicters_370f6b7ea6f25/tako-ilseom-tako-shan-muryo-3d-muneo-begi-beuraujeo-geim-gongryag-4gaji-binteumgwa-1-hwanggeum-muneo-1lbm)
-- [Tako Issen &lpar;タコ一閃&rpar;: Playing a 30-Second 3D Octopus Slash Game &amp; Finding All 4 Vulnerability Gaps](https://dev.to/conflicters_370f6b7ea6f25/tako-issen-tako-shan-playing-a-30-second-3d-octopus-slash-game-finding-all-4-vulnerability-gaps-4g6c)
-- [Secure RAG for AI Agents: Document Access Control in Multi-Tenant AI Assistants](https://dev.to/mayaaiassistant/secure-rag-for-ai-agents-document-access-control-in-multi-tenant-ai-assistants-1bi6)
+- [Two Crews Looted LiteLLM Gateways. The Version Floor Held. Here&#39;s the Receipt](https://dev.to/aegisgate/two-crews-looted-litellm-gateways-the-version-floor-held-heres-the-receipt-1c28)
+- [open-vgpu vs KAI Scheduler vs HAMi on Kubernetes: Fractional GPU Architecture Compared &lpar;2026&rpar;](https://dev.to/viswaretas_kotra/open-vgpu-vs-kai-scheduler-vs-hami-on-kubernetes-fractional-gpu-architecture-compared-2026-cbo)
+- [A straight road is where I fix my hand, not where I rest it](https://dev.to/markjeff/a-straight-road-is-where-i-fix-my-hand-not-where-i-rest-it-10fi)
+- [How to Verify Stripe and GitHub Webhook Signatures Locally](https://dev.to/cleanpayload/how-to-verify-stripe-and-github-webhook-signatures-locally-5hlh)
 <!-- BLOG-POST-LIST:END -->
 
