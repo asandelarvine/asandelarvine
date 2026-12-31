@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Two Crews Looted LiteLLM Gateways. The Version Floor Held. Here&#39;s the Receipt](https://dev.to/aegisgate/two-crews-looted-litellm-gateways-the-version-floor-held-heres-the-receipt-1c28)
-- [open-vgpu vs KAI Scheduler vs HAMi on Kubernetes: Fractional GPU Architecture Compared &lpar;2026&rpar;](https://dev.to/viswaretas_kotra/open-vgpu-vs-kai-scheduler-vs-hami-on-kubernetes-fractional-gpu-architecture-compared-2026-cbo)
-- [A straight road is where I fix my hand, not where I rest it](https://dev.to/markjeff/a-straight-road-is-where-i-fix-my-hand-not-where-i-rest-it-10fi)
-- [How to Verify Stripe and GitHub Webhook Signatures Locally](https://dev.to/cleanpayload/how-to-verify-stripe-and-github-webhook-signatures-locally-5hlh)
+- [IA en empresas latinoamericanas: ahorro medible y nuevos ingresos en 2026](https://dev.to/hlo21/ia-en-empresas-latinoamericanas-ahorro-medible-y-nuevos-ingresos-en-2026-5bj0)
+- [Use Internet RDP Counts to Find Questions, Not Answers](https://dev.to/katherinewestbrook/use-internet-rdp-counts-to-find-questions-not-answers-1g2l)
+- [Counting 42,000 bricks in the browser: five lessons from a house planner](https://dev.to/asadkhanzarin/counting-42000-bricks-in-the-browser-five-lessons-from-a-house-planner-1k9k)
+- [Feature Flags for a Small Team: Homegrown Table vs Unleash vs GrowthBook vs LaunchDarkly](https://dev.to/libme/feature-flags-for-a-small-team-homegrown-table-vs-unleash-vs-growthbook-vs-launchdarkly-154k)
 <!-- BLOG-POST-LIST:END -->
 
