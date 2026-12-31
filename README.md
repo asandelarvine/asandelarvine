@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Tool Schemas: additionalProperties:false Still Admits patternProperties](https://dev.to/andrewcooper578/tool-schemas-additionalpropertiesfalse-still-admits-patternproperties-23b5)
-- [How I work as a solo designer and developer: specs first, AI-assisted build second](https://dev.to/nasuhislamic/how-i-work-as-a-solo-designer-and-developer-specs-first-ai-assisted-build-second-1lg2)
-- [HLS AES-128 encryption is not DRM: what it stops in an LMS and what it doesn&#39;t](https://dev.to/mtarek95/hls-aes-128-encryption-is-not-drm-what-it-stops-in-an-lms-and-what-it-doesnt-47j9)
-- [MonkeyAI Model Grant Edit: Don&#39;t Count People From the Editor](https://dev.to/christineclarke88/monkeyai-model-grant-edit-dont-count-people-from-the-editor-1k8h)
+- [The Hidden Multiplier in Automation Billing &lpar;and When Self-Hosting Isn&#39;t Worth It&rpar;](https://dev.to/lion888/the-hidden-multiplier-in-automation-billing-and-when-self-hosting-isnt-worth-it-3ej2)
+- [타코 일섬 &lpar;タコ一閃&rpar; 무료 3D 문어 베기 브라우저 게임 공략: 4가지 빈틈과 1% 황금 문어](https://dev.to/conflicters_370f6b7ea6f25/tako-ilseom-tako-shan-muryo-3d-muneo-begi-beuraujeo-geim-gongryag-4gaji-binteumgwa-1-hwanggeum-muneo-1lbm)
+- [Tako Issen &lpar;タコ一閃&rpar;: Playing a 30-Second 3D Octopus Slash Game &amp; Finding All 4 Vulnerability Gaps](https://dev.to/conflicters_370f6b7ea6f25/tako-issen-tako-shan-playing-a-30-second-3d-octopus-slash-game-finding-all-4-vulnerability-gaps-4g6c)
+- [Secure RAG for AI Agents: Document Access Control in Multi-Tenant AI Assistants](https://dev.to/mayaaiassistant/secure-rag-for-ai-agents-document-access-control-in-multi-tenant-ai-assistants-1bi6)
 <!-- BLOG-POST-LIST:END -->
 
