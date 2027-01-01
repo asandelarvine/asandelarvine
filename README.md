@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [IA en empresas latinoamericanas: ahorro medible y nuevos ingresos en 2026](https://dev.to/hlo21/ia-en-empresas-latinoamericanas-ahorro-medible-y-nuevos-ingresos-en-2026-5bj0)
-- [Use Internet RDP Counts to Find Questions, Not Answers](https://dev.to/katherinewestbrook/use-internet-rdp-counts-to-find-questions-not-answers-1g2l)
-- [Counting 42,000 bricks in the browser: five lessons from a house planner](https://dev.to/asadkhanzarin/counting-42000-bricks-in-the-browser-five-lessons-from-a-house-planner-1k9k)
-- [Feature Flags for a Small Team: Homegrown Table vs Unleash vs GrowthBook vs LaunchDarkly](https://dev.to/libme/feature-flags-for-a-small-team-homegrown-table-vs-unleash-vs-growthbook-vs-launchdarkly-154k)
+- [Hello 2027, DEV Community! 🚀](https://dev.to/devopswithravi/hello-2027-dev-community-14jc)
+- [Will a runner block an angled drain? A Python clearance check](https://dev.to/shawn_lee_8d4afa8d6ff67ad/will-a-runner-block-an-angled-drain-a-python-clearance-check-3b1n)
+- [We Mapped 500 Cross-Layer Tech Stack Combinations Across 4.26M Websites — Here Is What Actually Runs Together](https://dev.to/sumlator/we-mapped-500-cross-layer-tech-stack-combinations-across-426m-websites-here-is-what-actually-29o0)
+- [I built a local X-ray dashboard to see what&#39;s eating my Claude Code, Codex, and Cursor context before turn 1](https://dev.to/fonecc/i-built-a-local-x-ray-dashboard-to-see-whats-eating-my-claude-code-codex-and-cursor-context-104i)
 <!-- BLOG-POST-LIST:END -->
 
