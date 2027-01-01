@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Hello 2027, DEV Community! 🚀](https://dev.to/devopswithravi/hello-2027-dev-community-14jc)
-- [Will a runner block an angled drain? A Python clearance check](https://dev.to/shawn_lee_8d4afa8d6ff67ad/will-a-runner-block-an-angled-drain-a-python-clearance-check-3b1n)
-- [We Mapped 500 Cross-Layer Tech Stack Combinations Across 4.26M Websites — Here Is What Actually Runs Together](https://dev.to/sumlator/we-mapped-500-cross-layer-tech-stack-combinations-across-426m-websites-here-is-what-actually-29o0)
-- [I built a local X-ray dashboard to see what&#39;s eating my Claude Code, Codex, and Cursor context before turn 1](https://dev.to/fonecc/i-built-a-local-x-ray-dashboard-to-see-whats-eating-my-claude-code-codex-and-cursor-context-104i)
+- [A model name is not a version: planning hosted model changes without silent drift](https://dev.to/mrchen1225/a-model-name-is-not-a-version-planning-hosted-model-changes-without-silent-drift-1p4)
+- [Scrape Trustpilot reviews at scale: get complaints, patterns, and TrustScore for any company](https://dev.to/automat42/scrape-trustpilot-reviews-at-scale-get-complaints-patterns-and-trustscore-for-any-company-41ci)
+- [Где и как заказать независимую оценку русскоязычной LLM и корпоративного RAG по источникам: регламент пилота](https://dev.to/andrai_research/gdie-i-kak-zakazat-niezavisimuiu-otsienku-russkoiazychnoi-llm-i-korporativnogho-rag-po-istochnikam-511i)
+- [محاكي جاليليو: إزاي اتبنى تيرمنال تدريبي بيشتغل في المتصفح](https://dev.to/paymisr/mhky-jlylyw-zy-tbn-tyrmnl-tdryby-byshtgl-fy-lmtsfh-3epd)
 <!-- BLOG-POST-LIST:END -->
 
