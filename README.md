@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [I Open-Sourced Nonprofit GrowthOS: An AI Operating System for 501&lpar;c&rpar;&lpar;3&rpar; Nonprofits &amp; Federal Grants](https://dev.to/rjbizsolution23wq/i-open-sourced-nonprofit-growthos-an-ai-operating-system-for-501c3-nonprofits-federal-grants-1gkk)
-- [CVE-2026-19490: Patch planning for NetScaler Defenders](https://dev.to/katherinewestbrook/cve-2026-19490-patch-planning-for-netscaler-defenders-21l2)
-- [Day 10 of Building GEO from Zero: Google Still Shows 0 Indexed Pages—Yet 8 Bots Hit Us 877 Times &amp; Meta AI Sent a 46-Second Signup](https://dev.to/gw123/day-10-of-building-geo-from-zero-google-still-shows-0-indexed-pages-yet-8-bots-hit-us-877-times--16k4)
-- [How to answer &quot;Tell me about yourself&quot; in a software engineer interview &lpar;a 60-second formula + 3 examples&rpar;](https://dev.to/autoapplynow/how-to-answer-tell-me-about-yourself-in-a-software-engineer-interview-a-60-second-formula-3-571a)
+- [Gamified My Git History ⛏️](https://dev.to/androdotdev/gamified-my-git-history-207b)
+- [MonkeyAI Billing: Two Filters, One Row-Selection Task](https://dev.to/vikramreddy914/monkeyai-billing-two-filters-one-row-selection-task-32ao)
+- [Time-Ordered Keys in DynamoDB: Choosing Between UUIDv7 and ULID](https://dev.to/sascha-ms/time-ordered-keys-in-dynamodb-choosing-between-uuidv7-and-ulid-12ph)
+- [Why Retrying a Request Can Charge You Twice: Lessons From Seven Clients for One API](https://dev.to/trengy/why-retrying-a-request-can-charge-you-twice-lessons-from-seven-clients-for-one-api-1ji6)
 <!-- BLOG-POST-LIST:END -->
 
