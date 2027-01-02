@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Secure the Repository collection resolution path](https://dev.to/fredericktolliver/secure-the-repository-collection-resolution-path-4kkp)
-- [How to print PDF sewing patterns: the tiling pipeline behind SewDraft](https://dev.to/jay_sewdraft/how-to-print-pdf-sewing-patterns-the-tiling-pipeline-behind-sewdraft-407m)
-- [Switching VS Code Inline Completion from GPT to Claude](https://dev.to/mtbdorion/switching-vs-code-inline-completion-from-gpt-to-claude-338i)
-- [How to read a teleprompter naturally: the voice-follow engine I built for PrompterCue](https://dev.to/jay_promptercue/how-to-read-a-teleprompter-naturally-the-voice-follow-engine-i-built-for-promptercue-88d)
+- [I Open-Sourced Nonprofit GrowthOS: An AI Operating System for 501&lpar;c&rpar;&lpar;3&rpar; Nonprofits &amp; Federal Grants](https://dev.to/rjbizsolution23wq/i-open-sourced-nonprofit-growthos-an-ai-operating-system-for-501c3-nonprofits-federal-grants-1gkk)
+- [CVE-2026-19490: Patch planning for NetScaler Defenders](https://dev.to/katherinewestbrook/cve-2026-19490-patch-planning-for-netscaler-defenders-21l2)
+- [Day 10 of Building GEO from Zero: Google Still Shows 0 Indexed Pages—Yet 8 Bots Hit Us 877 Times &amp; Meta AI Sent a 46-Second Signup](https://dev.to/gw123/day-10-of-building-geo-from-zero-google-still-shows-0-indexed-pages-yet-8-bots-hit-us-877-times--16k4)
+- [How to answer &quot;Tell me about yourself&quot; in a software engineer interview &lpar;a 60-second formula + 3 examples&rpar;](https://dev.to/autoapplynow/how-to-answer-tell-me-about-yourself-in-a-software-engineer-interview-a-60-second-formula-3-571a)
 <!-- BLOG-POST-LIST:END -->
 
