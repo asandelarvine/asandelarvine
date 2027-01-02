@@ -79,9 +79,9 @@ I am a Full Stack Developer <img src="https://media.giphy.com/media/WUlplcMpOCEm
 ### :writing_hand: Blog Posts :
 
 <!-- BLOG-POST-LIST:START -->
-- [Gamified My Git History ⛏️](https://dev.to/androdotdev/gamified-my-git-history-207b)
-- [MonkeyAI Billing: Two Filters, One Row-Selection Task](https://dev.to/vikramreddy914/monkeyai-billing-two-filters-one-row-selection-task-32ao)
-- [Time-Ordered Keys in DynamoDB: Choosing Between UUIDv7 and ULID](https://dev.to/sascha-ms/time-ordered-keys-in-dynamodb-choosing-between-uuidv7-and-ulid-12ph)
-- [Why Retrying a Request Can Charge You Twice: Lessons From Seven Clients for One API](https://dev.to/trengy/why-retrying-a-request-can-charge-you-twice-lessons-from-seven-clients-for-one-api-1ji6)
+- [From production traces to RL environments](https://dev.to/traceroot-ai/from-production-traces-to-rl-environments-22fh)
+- [KV-Cache Eviction Benchmarks: Heavy-Hitter Oracle &lpar;H2O&rpar; vs. Attention Sinks](https://dev.to/researcho/kv-cache-eviction-benchmarks-heavy-hitter-oracle-h2o-vs-attention-sinks-1nm5)
+- [MLOps Best Practices: A Practical Guide for 2027](https://dev.to/muthali/mlops-best-practices-a-practical-guide-for-2027-4f3e)
+- [Multilingual Database Design: Schemas, Fallbacks and Search](https://dev.to/daniel_cruz_aaf7dd957e107/multilingual-database-design-schemas-fallbacks-and-search-h83)
 <!-- BLOG-POST-LIST:END -->
 
